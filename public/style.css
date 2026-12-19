@@ -113,6 +113,7 @@ nav {
 nav button {
   position: relative;
   font-weight: bold;
+  padding: 8px 0 10px;
 }
 .active {
   color: var(--accent);
@@ -120,12 +121,11 @@ nav button {
 .active:after {
   content: "";
   position: absolute;
-  bottom: -12px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
   background: var(--orange);
-  width: 7px;
-  height: 7px;
-  border-radius: 100%;
-  left: calc(50% - 3px);
 }
 .tools {
   gap: 23px;
@@ -172,7 +172,7 @@ h1 {
   font-size: clamp(34px, 3.75vw, 51px);
   line-height: 1.35;
   letter-spacing: -2px;
-  margin: 15px 0 29px;
+  margin: 0 0 29px;
 }
 em {
   font-style: normal;
@@ -454,9 +454,6 @@ textarea {
     padding: 0;
     text-align: center;
   }
-  .intro small {
-    justify-content: center;
-  }
   h1 {
     font-size: clamp(24px, 7.5vw, 40px);
     margin: 10px 0 16px;
@@ -512,12 +509,23 @@ textarea {
 button, textarea, input[type=email] {border-radius:0}
 @media (max-width:360px){.tools{gap:12px}}
 @media (min-width:761px) and (max-width:875px){.brand{font-size:15px;gap:6px}nav{gap:14px}.tools{gap:12px}}
-.levels button:disabled {
-  color:var(--ink);
-  background:transparent;
-  cursor:default;
+.soon .primary {
+  margin-top: 8px;
 }
-.levels button:disabled span {opacity:.75}
+.faq details {
+  border: 1px solid var(--ink);
+  margin: 10px 0;
+  padding: 0 18px;
+  background: var(--paper);
+}
+.faq summary {
+  cursor: pointer;
+  padding: 16px 0;
+  font-weight: bold;
+}
+.faq details p {
+  margin: 0 0 16px;
+}
 @media (min-width:761px) and (max-width:1000px) {
   h1 {font-size:3.75vw;letter-spacing:-1px}
 }
@@ -526,7 +534,6 @@ button, textarea, input[type=email] {border-radius:0}
   .tools {gap:0}
   .tools button,nav button,.brand,.pages button,.controls button,.back {min-height:44px}
   .tools button {width:42px}
-  .active:after {bottom:0}
   .hero {padding-top:24px}
   .levels span {font-size:12px;line-height:1.25;max-width:50px}
   .levels button {min-height:74px;display:flex;flex-direction:column;align-items:center;padding:8px 0}
@@ -557,8 +564,6 @@ button, textarea, input[type=email] {border-radius:0}
 .classroom .fox {width:44%;height:82%;right:0;bottom:10%}
 .classroom .rabbit {width:29%;height:60%;left:0;bottom:7%;animation-delay:.08s}
 .classroom .tanuki {width:28%;height:49%;left:29%;bottom:3%;animation-delay:.16s}
-.sun {position:absolute;right:9%;top:6%;width:32%;aspect-ratio:1;border-radius:50%;background:#ed7621}
-.wisps {position:absolute;inset:0;width:100%;color:#c89c5c}
 .letter {position:absolute;font:600 6cqw serif;animation:float 6s ease-in-out infinite}
 .one {left:26%;top:23%;rotate:-16deg}
 .two {left:36%;top:12%;rotate:9deg;color:var(--accent);animation-delay:-2s}

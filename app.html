@@ -6,7 +6,13 @@
       </button>
       <nav>
         @for (n of nav; track n; let i = $index) {
-          <button [class.active]="page === i" (click)="go(i)">{{ n }}</button>
+          <button
+            [class.active]="page === i"
+            [attr.aria-current]="page === i ? 'page' : null"
+            (click)="go(i)"
+          >
+            {{ n }}
+          </button>
         }
       </nav>
       <div class="tools">
@@ -22,7 +28,7 @@
             }
           </svg>
         </button>
-        <button aria-label="Settings" (click)="go(4)">
+        <button aria-label="Settings" (click)="go(5)">
           <svg viewBox="0 0 24 24">
             <circle cx="12" cy="12" r="3.3" />
             <path
@@ -37,10 +43,9 @@
     @if (!saved) {
       <p role="alert">Storage unavailable. Changes may be lost on refresh.</p>
     }
-    @if (page === 0 && lesson < 0) {
+    @if (page === 0 && lesson < 0 && ready) {
       <section class="hero">
         <div class="intro">
-          <small><i></i> JLPT N{{ 5 - level }} · {{ levels[level] }}</small>
           <h1>Learn Japanese<br /><em>Step by step</em></h1>
           <div class="progress">
             {{ count }} of {{ list.length }} lessons completed
@@ -59,13 +64,6 @@
           </button>
         </div>
         <div class="classroom" role="img" aria-label="A fox teaches hiragana to a rabbit and a tanuki">
-          <div class="sun"></div>
-          <svg class="wisps" viewBox="0 0 600 400" aria-hidden="true">
-            <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-              <path d="M329 70h72q12 0 12 6t-12 6h-40q-8 0-8 5t8 5h82M313 82h25M370 58h64"/>
-              <path d="M524 111h61M548 122h42M98 86h38m-63 9h47"/>
-            </g>
-          </svg>
           <span class="letter one" lang="ja">あ</span>
           <span class="letter two" lang="ja">い</span>
           <span class="letter three" lang="ja">う</span>
@@ -79,18 +77,33 @@
       <div class="levels">
         @for (l of levels; track l; let i = $index) {
           <button
-            [disabled]="!available.has(i)"
             [class.chosen]="level === i"
             [attr.aria-pressed]="level === i"
             (click)="select(i)"
           >
-            N{{ 5 - i }} <span>{{ available.has(i) ? l : 'Coming soon' }}</span>
+            N{{ 5 - i }} <span>{{ l }}</span>
           </button>
         }
       </div>
     }
 
-    @if (page === 1) {
+    @if (!ready && page < 3 && lesson < 0) {
+      <article class="soon">
+        <small>N{{ 5 - level }} · {{ levels[level] }}</small>
+        <h2>Coming soon</h2>
+        <p>
+          {{
+            page === 1
+              ? "Practice tests for N" + (5 - level) + " are not available yet."
+              : page === 2
+                ? "The notebook for N" + (5 - level) + " is not available yet."
+                : "Lessons for N" + (5 - level) + " are not available yet."
+          }}
+          N5 is open now, and this level will appear here when it is released.
+        </p>
+        <button class="primary" (click)="select(0)">Study N5 →</button>
+      </article>
+    } @else if (page === 1) {
       <practice-tests [level]="level" [history]="history" (saved)="save()" />
     } @else if (page === 0 && lesson < 0) {
       <div class="heading">
@@ -122,6 +135,17 @@
           </button>
         }
       </div>
+    } @else if (page === 4) {
+      <article class="faq">
+        <h2>FAQ</h2>
+        <p>Common questions about the JLPT and this study path.</p>
+        @for (f of faqs; track f.q) {
+          <details>
+            <summary>{{ f.q }}</summary>
+            <p>{{ f.a }}</p>
+          </details>
+        }
+      </article>
     } @else {
       <article>
         <button class="back" (click)="go(0)">← Study path</button>
