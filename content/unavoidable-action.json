@@ -1,0 +1,16 @@
+{
+  "id": "3-2",
+  "title": "Unavoidable action",
+  "icon": "要",
+  "body": "Use the negative stem plus ざるを得ない for a forced choice. する becomes せざるを得ない.",
+  "example": "予定を変更せざるを得なかった。",
+  "q": "What does the speaker convey?",
+  "right": "No alternative",
+  "answers": [
+    "No alternative",
+    "A preference",
+    "A prohibition"
+  ],
+  "pages": [],
+  "hint": "予定を変更せざるを得なかった。 — Use the negative stem plus ざるを得ない for a forced choice"
+}

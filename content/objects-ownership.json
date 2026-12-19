@@ -1,0 +1,21 @@
+{
+  "id": "0-5",
+  "title": "Objects & ownership",
+  "icon": "本",
+  "body": "Lesson 2 · Use これ near you, それ near your listener and あれ away from both. の links owner to object.",
+  "example": "これは私の本です。• This is my book.",
+  "q": "Which means “that over there”?",
+  "right": "あれ",
+  "answers": [
+    "あれ",
+    "これ",
+    "それ"
+  ],
+  "pages": [
+    "17",
+    "18",
+    "16",
+    "19"
+  ],
+  "hint": "これは私の本です。• This is my book. — Lesson 2 · Use これ near you, それ near your listener and あれ away from both"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "3-4",
+  "title": "Reading an argument",
+  "icon": "論",
+  "body": "Separate a concession introduced by 確かに from the main claim after しかし.",
+  "example": "確かに便利だ。しかし、費用を考えると導入は見送るべきだ。",
+  "q": "What does the writer recommend?",
+  "right": "Hold off on adoption",
+  "answers": [
+    "Hold off on adoption",
+    "Adopt immediately",
+    "Ignore the cost"
+  ],
+  "pages": [],
+  "hint": "確かに便利だ。しかし、費用を考えると導入は見送るべきだ。 — Separate a concession introduced by 確かに from the main claim after しかし"
+}

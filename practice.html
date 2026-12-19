@@ -1,0 +1,82 @@
+@if (test; as t) {
+  <article>
+    <button class="back" (click)="close()">← All tests</button>
+    <small>N{{ 5 - level }} · {{ t.kind }} {{ retry ? " · Retry" : "" }}</small>
+    <h2>{{ t.title }}</h2>
+    @if (index < questions.length) {
+      <p>Question {{ index + 1 }} of {{ questions.length }}</p>
+      <div class="track">
+        <div [style.width.%]="(100 * index) / questions.length"></div>
+      </div>
+      @if (t.kind === "Vocabulary") {
+        <p>Choose the English meaning.</p>
+      }
+      <study-question
+        [question]="questions[index]"
+        [locked]="true"
+        (pick)="responses[index] = $event"
+      />
+      @if (responses[index]) {
+        <button class="primary" (click)="advance(t)">
+          {{
+            index + 1 === questions.length ? "See results" : "Next question"
+          }}
+          →
+        </button>
+      }
+    } @else {
+      <h3>Score · {{ index - errors.length }} / {{ index }}</h3>
+      @if (errors.length) {
+        <button class="primary" (click)="start(t, errors)">
+          Retry missed questions
+        </button>
+      }
+      <button class="option" (click)="start(t)">Retake full test ↻</button>
+      @for (q of questions; track q; let i = $index) {
+        <div class="review">
+          <strong>{{ responses[i] === q.right ? "✓" : "✕" }} {{ q.q }}</strong>
+          @if (responses[i] !== q.right) {
+            <p>Your answer · {{ responses[i] }}</p>
+          }
+          <p>Answer · {{ q.right }}</p>
+          @if (q.page) {
+            <details>
+              <summary>Review notes · p. {{q.page}}</summary>
+              <study-notes [pages]="[q.page]" [review]="true"/>
+            </details>
+          }
+        </div>
+      }
+    }
+  </article>
+} @else {
+  <div class="heading">
+    <h2>N{{ 5 - level }} Tests</h2>
+  </div>
+  @if (!level) {
+    <div class="pages">
+      @for (f of ["All", "Grammar", "Vocabulary"]; track f) {
+        <button [class.chosen]="filter === f" (click)="filter = f">
+          {{ f }}
+        </button>
+      }
+    </div>
+    <p>Based on the PDF notes · Choose a test to begin.</p>
+  } @else {
+    <p>Supplemental practice · PDF tests are under N5.</p>
+  }
+  <div class="rows">
+    @for (t of tests[level]; track t.id) {
+      @if (filter === "All" || filter === t.kind) {
+        <button class="row" (click)="start(t)">
+          <small>{{ t.kind }} · {{ t.questions.length }} questions</small
+          ><strong>{{ t.title }}</strong>
+          @if (history[t.id]; as scores) {
+            <span>Recent scores · {{ scores.join(" · ") }}</span>
+          }
+          <span class="start">Start test →</span>
+        </button>
+      }
+    }
+  </div>
+}

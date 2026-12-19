@@ -1,0 +1,16 @@
+{
+  "id": "3-0",
+  "title": "Partial negation",
+  "icon": "否",
+  "body": "わけではない limits a claim. Look for 必ずしも to signal “not necessarily”.",
+  "example": "高い物が必ずしも良いわけではない。",
+  "q": "What is implied?",
+  "right": "Price does not guarantee quality",
+  "answers": [
+    "Price does not guarantee quality",
+    "Price guarantees quality",
+    "Cheap is always best"
+  ],
+  "pages": [],
+  "hint": "高い物が必ずしも良いわけではない。 — わけではない limits a claim"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "1-3",
+  "title": "Plans",
+  "icon": "予",
+  "body": "Use dictionary form plus つもり for an intention. Use ない before つもり for a negative plan.",
+  "example": "来年留学するつもりです。• I intend to study abroad next year.",
+  "q": "Which means a plan?",
+  "right": "予定",
+  "answers": [
+    "予定",
+    "経験",
+    "理由"
+  ],
+  "pages": [],
+  "hint": "来年留学するつもりです。• I intend to study abroad next year. — Use dictionary form plus つもり for an intention"
+}

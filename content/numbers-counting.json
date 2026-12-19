@@ -1,0 +1,19 @@
+{
+  "id": "0-2",
+  "title": "Numbers & counting",
+  "icon": "数",
+  "body": "Combine 十 (ten) with units. Place the multiplier first and the remainder last. Watch for changes like 三百 (さんびゃく).",
+  "example": "二十四 = 2 × 10 + 4",
+  "q": "Read 三十二.",
+  "right": "32",
+  "answers": [
+    "32",
+    "23",
+    "302"
+  ],
+  "pages": [
+    "1",
+    "6"
+  ],
+  "hint": "二十四 = 2 × 10 + 4 — Combine 十 (ten) with units"
+}

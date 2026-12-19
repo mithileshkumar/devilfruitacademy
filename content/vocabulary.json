@@ -1,0 +1,284 @@
+[
+  {
+    "id": "words9",
+    "page": "9",
+    "title": "People & jobs",
+    "entries": [
+      {
+        "q": "わたし",
+        "right": "I",
+        "hint": "The speaker"
+      },
+      {
+        "q": "せんせい",
+        "right": "Teacher",
+        "hint": "Teaches a class"
+      },
+      {
+        "q": "がくせい",
+        "right": "Student",
+        "hint": "Attends classes"
+      },
+      {
+        "q": "いしゃ",
+        "right": "Doctor",
+        "hint": "Treats patients"
+      },
+      {
+        "q": "ぎんこういん",
+        "right": "Bank employee",
+        "hint": "Works with money"
+      },
+      {
+        "q": "だいがく",
+        "right": "University",
+        "hint": "Higher education"
+      },
+      {
+        "q": "びょういん",
+        "right": "Hospital",
+        "hint": "Patients go here"
+      },
+      {
+        "q": "だれ",
+        "right": "Who?",
+        "hint": "Ask about a person"
+      }
+    ]
+  },
+  {
+    "id": "words17",
+    "page": "17",
+    "title": "Everyday objects",
+    "entries": [
+      {
+        "q": "ほん",
+        "right": "Book",
+        "hint": "Read its chapters"
+      },
+      {
+        "q": "じしょ",
+        "right": "Dictionary",
+        "hint": "Look up a word"
+      },
+      {
+        "q": "ざっし",
+        "right": "Magazine",
+        "hint": "Published periodically"
+      },
+      {
+        "q": "しんぶん",
+        "right": "Newspaper",
+        "hint": "Daily headlines"
+      },
+      {
+        "q": "えんぴつ",
+        "right": "Pencil",
+        "hint": "Can be sharpened"
+      },
+      {
+        "q": "かぎ",
+        "right": "Key",
+        "hint": "Unlocks a door"
+      },
+      {
+        "q": "かさ",
+        "right": "Umbrella",
+        "hint": "For rainy days"
+      },
+      {
+        "q": "とけい",
+        "right": "Clock",
+        "hint": "Tells time"
+      }
+    ]
+  },
+  {
+    "id": "words21",
+    "page": "21",
+    "title": "Around town",
+    "entries": [
+      {
+        "q": "きょうしつ",
+        "right": "Classroom",
+        "hint": "Has desks for students"
+      },
+      {
+        "q": "しょくどう",
+        "right": "Dining hall",
+        "hint": "Meals are served here"
+      },
+      {
+        "q": "じむしょ",
+        "right": "Office",
+        "hint": "Administrative work"
+      },
+      {
+        "q": "うけつけ",
+        "right": "Reception desk",
+        "hint": "Visitors check in here"
+      },
+      {
+        "q": "かいだん",
+        "right": "Stairs",
+        "hint": "Climb these"
+      },
+      {
+        "q": "へや",
+        "right": "Room",
+        "hint": "Part of a building"
+      },
+      {
+        "q": "かいしゃ",
+        "right": "Company",
+        "hint": "A business"
+      },
+      {
+        "q": "うち",
+        "right": "Home",
+        "hint": "Where you live"
+      }
+    ]
+  },
+  {
+    "id": "words25",
+    "page": "25",
+    "title": "Time & routines",
+    "entries": [
+      {
+        "q": "あした",
+        "right": "Tomorrow",
+        "hint": "After today"
+      },
+      {
+        "q": "きのう",
+        "right": "Yesterday",
+        "hint": "Before today"
+      },
+      {
+        "q": "あさ",
+        "right": "Morning",
+        "hint": "Sunrise"
+      },
+      {
+        "q": "ばん",
+        "right": "Evening",
+        "hint": "After daytime"
+      },
+      {
+        "q": "おきます",
+        "right": "Wake up",
+        "hint": "Start the day"
+      },
+      {
+        "q": "ねます",
+        "right": "Go to bed",
+        "hint": "End the day"
+      },
+      {
+        "q": "はたらきます",
+        "right": "Work",
+        "hint": "Do a job"
+      },
+      {
+        "q": "やすみます",
+        "right": "Take a break",
+        "hint": "Pause work"
+      }
+    ]
+  },
+  {
+    "id": "words34",
+    "page": "34",
+    "title": "Getting around",
+    "entries": [
+      {
+        "q": "えき",
+        "right": "Station",
+        "hint": "Where trains stop"
+      },
+      {
+        "q": "ひこうき",
+        "right": "Airplane",
+        "hint": "Flies high"
+      },
+      {
+        "q": "ふね",
+        "right": "Ship",
+        "hint": "Crosses water"
+      },
+      {
+        "q": "でんしゃ",
+        "right": "Train",
+        "hint": "Runs on rails"
+      },
+      {
+        "q": "ちかてつ",
+        "right": "Subway",
+        "hint": "Usually below street level"
+      },
+      {
+        "q": "じてんしゃ",
+        "right": "Bicycle",
+        "hint": "Has pedals"
+      },
+      {
+        "q": "あるいて",
+        "right": "On foot",
+        "hint": "No vehicle"
+      },
+      {
+        "q": "がっこう",
+        "right": "School",
+        "hint": "Where pupils learn"
+      }
+    ]
+  },
+  {
+    "id": "words39",
+    "page": "39",
+    "title": "Food & drink",
+    "entries": [
+      {
+        "q": "たまご",
+        "right": "Egg",
+        "hint": "Has a shell"
+      },
+      {
+        "q": "にく",
+        "right": "Meat",
+        "hint": "A butcher sells it"
+      },
+      {
+        "q": "さかな",
+        "right": "Fish",
+        "hint": "Lives in water"
+      },
+      {
+        "q": "やさい",
+        "right": "Vegetables",
+        "hint": "Carrots and onions"
+      },
+      {
+        "q": "くだもの",
+        "right": "Fruit",
+        "hint": "Apples and oranges"
+      },
+      {
+        "q": "みず",
+        "right": "Water",
+        "hint": "Clear and unsweetened"
+      },
+      {
+        "q": "おちゃ",
+        "right": "Green tea",
+        "hint": "Brewed from leaves"
+      },
+      {
+        "q": "ぎゅうにゅう",
+        "right": "Milk",
+        "hint": "From a cow"
+      }
+    ]
+  }
+]

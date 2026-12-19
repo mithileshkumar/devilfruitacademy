@@ -1,0 +1,16 @@
+{
+  "id": "2-4",
+  "title": "Reading a message",
+  "icon": "便",
+  "body": "Track the change of plan after ただし (however).",
+  "example": "会議は三時からです。ただし、担当者は三十分前に来てください。",
+  "q": "When should staff in charge arrive?",
+  "right": "2:30",
+  "answers": [
+    "2:30",
+    "3:00",
+    "3:30"
+  ],
+  "pages": [],
+  "hint": "会議は三時からです。ただし、担当者は三十分前に来てください。 — Track the change of plan after ただし (however)"
+}

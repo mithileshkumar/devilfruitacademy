@@ -1,0 +1,16 @@
+{
+  "id": "4-2",
+  "title": "Fine distinctions",
+  "icon": "差",
+  "body": "免れない describes an unavoidable outcome, often negative. 免れる means to escape it.",
+  "example": "批判は免れないだろう。",
+  "q": "What is likely?",
+  "right": "Inevitable criticism",
+  "answers": [
+    "Inevitable criticism",
+    "No criticism",
+    "Universal praise"
+  ],
+  "pages": [],
+  "hint": "批判は免れないだろう。 — 免れない describes an unavoidable outcome, often negative"
+}

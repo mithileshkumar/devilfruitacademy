@@ -1,0 +1,16 @@
+{
+  "id": "4-0",
+  "title": "Formal conditions",
+  "icon": "限",
+  "body": "Use をもって to mark a formal cutoff in an announcement.",
+  "example": "本日をもって受付を終了いたします。",
+  "q": "When do applications close?",
+  "right": "Today",
+  "answers": [
+    "Today",
+    "Next week",
+    "Yesterday"
+  ],
+  "pages": [],
+  "hint": "本日をもって受付を終了いたします。 — Use をもって to mark a formal cutoff in an announcement"
+}

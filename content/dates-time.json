@@ -1,0 +1,26 @@
+{
+  "id": "0-7",
+  "title": "Dates & time",
+  "icon": "時",
+  "body": "Lesson 4 · Read 時 as じ after a number for the hour. 半 adds half an hour. Learn irregular dates like 二日 (ふつか).",
+  "example": "七時半に起きます。• I wake up at 7:30.",
+  "q": "What time is 九時半?",
+  "right": "9:30",
+  "answers": [
+    "9:30",
+    "7:30",
+    "9:00"
+  ],
+  "pages": [
+    "8",
+    "12",
+    "13",
+    "25",
+    "26",
+    "24",
+    "27",
+    "28",
+    "36"
+  ],
+  "hint": "七時半に起きます。• I wake up at 7:30. — Lesson 4 · Read 時 as じ after a number for the hour"
+}

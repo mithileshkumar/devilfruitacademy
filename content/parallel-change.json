@@ -1,0 +1,16 @@
+{
+  "id": "3-1",
+  "title": "Parallel change",
+  "icon": "変",
+  "body": "Use につれて when one change accompanies another.",
+  "example": "日が暮れるにつれて寒くなった。",
+  "q": "What happened as evening fell?",
+  "right": "It grew colder",
+  "answers": [
+    "It grew colder",
+    "It got warmer",
+    "It stayed the same"
+  ],
+  "pages": [],
+  "hint": "日が暮れるにつれて寒くなった。 — Use につれて when one change accompanies another"
+}

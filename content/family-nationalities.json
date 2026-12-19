@@ -1,0 +1,19 @@
+{
+  "id": "0-3",
+  "title": "Family & nationalities",
+  "icon": "家",
+  "body": "Add 人 (じん) to a country for nationality and 語 (ご) for language. Use 母 (はは) for your own mother when speaking to others.",
+  "example": "母はインド人です。• My mother is Indian.",
+  "q": "Japanese language?",
+  "right": "日本語",
+  "answers": [
+    "日本語",
+    "日本人",
+    "日本"
+  ],
+  "pages": [
+    "3",
+    "7"
+  ],
+  "hint": "母はインド人です。• My mother is Indian. — Add 人 (じん) to a country for nationality and 語 (ご) for language"
+}

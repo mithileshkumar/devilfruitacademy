@@ -1,0 +1,16 @@
+{
+  "id": "1-1",
+  "title": "Permission",
+  "icon": "許",
+  "body": "Add もいいですか to the て form to ask permission.",
+  "example": "座ってもいいですか。• May I sit down?",
+  "q": "Ask to enter. 入って＿。",
+  "right": "もいいですか",
+  "answers": [
+    "もいいですか",
+    "はいけません",
+    "います"
+  ],
+  "pages": [],
+  "hint": "座ってもいいですか。• May I sit down? — Add もいいですか to the て form to ask permission"
+}

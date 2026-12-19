@@ -1,0 +1,21 @@
+{
+  "id": "0-6",
+  "title": "Places & directions",
+  "icon": "所",
+  "body": "Lesson 3 · Use ここ for here and そこ for there. Ask where something is with どこ. Repeat the answer with a new place.",
+  "example": "駅はどこですか。• Where is the station?",
+  "q": "ここ means…",
+  "right": "here",
+  "answers": [
+    "here",
+    "when",
+    "who"
+  ],
+  "pages": [
+    "21",
+    "22",
+    "20",
+    "23"
+  ],
+  "hint": "駅はどこですか。• Where is the station? — Lesson 3 · Use ここ for here and そこ for there"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "1-2",
+  "title": "Experience",
+  "icon": "旅",
+  "body": "Use a past plain verb plus ことがある for past experience.",
+  "example": "京都に行ったことがあります。• I have been to Kyoto.",
+  "q": "寿司を＿ことがあります。 Have eaten.",
+  "right": "食べた",
+  "answers": [
+    "食べた",
+    "食べて",
+    "食べる"
+  ],
+  "pages": [],
+  "hint": "京都に行ったことがあります。• I have been to Kyoto. — Use a past plain verb plus ことがある for past experience"
+}

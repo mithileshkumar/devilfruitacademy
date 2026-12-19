@@ -1,0 +1,221 @@
+[
+  {
+    "id": "grammar0",
+    "title": "Introductions & objects",
+    "kind": "Grammar",
+    "questions": [
+      {
+        "page": "14",
+        "q": "わたし＿学生です。",
+        "right": "は",
+        "answers": [
+          "は",
+          "を",
+          "で"
+        ],
+        "hint": "Mark the sentence topic."
+      },
+      {
+        "page": "15",
+        "q": "先生です＿。 Are you a teacher?",
+        "right": "か",
+        "answers": [
+          "か",
+          "の",
+          "で"
+        ],
+        "hint": "A yes-or-no question needs a final particle."
+      },
+      {
+        "page": "20",
+        "q": "わたし＿かばん • my bag",
+        "right": "の",
+        "answers": [
+          "の",
+          "へ",
+          "を"
+        ],
+        "hint": "Show ownership."
+      },
+      {
+        "page": "17",
+        "q": "Which book is near the listener?",
+        "right": "その本",
+        "answers": [
+          "その本",
+          "この本",
+          "あの本"
+        ],
+        "hint": "Use the そ series."
+      },
+      {
+        "page": "17",
+        "q": "Point to an object near yourself.",
+        "right": "これ",
+        "answers": [
+          "これ",
+          "あれ",
+          "それ"
+        ],
+        "hint": "Use the こ series."
+      },
+      {
+        "page": "9",
+        "q": "Ask a stranger’s age politely.",
+        "right": "おいくつですか。",
+        "answers": [
+          "おいくつですか。",
+          "だれですか。",
+          "どこですか。"
+        ],
+        "hint": "Look for the polite age expression."
+      }
+    ]
+  },
+  {
+    "id": "grammar1",
+    "title": "Places & time",
+    "kind": "Grammar",
+    "questions": [
+      {
+        "page": "21",
+        "q": "トイレは＿ですか。 Ask where.",
+        "right": "どこ",
+        "answers": [
+          "どこ",
+          "だれ",
+          "なんじ"
+        ],
+        "hint": "Ask about a location."
+      },
+      {
+        "page": "21",
+        "q": "The reception desk is over there, away from both speakers.",
+        "right": "うけつけはあそこです。",
+        "answers": [
+          "うけつけはあそこです。",
+          "うけつけはここです。",
+          "うけつけはそこです。"
+        ],
+        "hint": "Use the あ series."
+      },
+      {
+        "page": "27",
+        "q": "What does 何時ですか ask about?",
+        "right": "Time",
+        "answers": [
+          "Time",
+          "Place",
+          "Nationality"
+        ],
+        "hint": "時 is an hour."
+      },
+      {
+        "page": "12",
+        "q": "How do you say 4 o’clock?",
+        "right": "よじ",
+        "answers": [
+          "よじ",
+          "よんじ",
+          "しじ"
+        ],
+        "hint": "Use the short reading of four."
+      },
+      {
+        "page": "25",
+        "q": "午前 means…",
+        "right": "a.m.",
+        "answers": [
+          "a.m.",
+          "p.m.",
+          "Half past"
+        ],
+        "hint": "前 means before."
+      },
+      {
+        "page": "28",
+        "q": "七時＿起きます。 At seven.",
+        "right": "に",
+        "answers": [
+          "に",
+          "を",
+          "へ"
+        ],
+        "hint": "Mark a specific time."
+      }
+    ]
+  },
+  {
+    "id": "grammar2",
+    "title": "Travel & daily actions",
+    "kind": "Grammar",
+    "questions": [
+      {
+        "page": "37",
+        "q": "京都＿行きます。 Choose the direction marker.",
+        "right": "へ",
+        "answers": [
+          "へ",
+          "を",
+          "で"
+        ],
+        "hint": "Written with he but pronounced e."
+      },
+      {
+        "page": "38",
+        "q": "電車＿行きます。 By train.",
+        "right": "で",
+        "answers": [
+          "で",
+          "の",
+          "を"
+        ],
+        "hint": "Mark the means of transport."
+      },
+      {
+        "page": "41",
+        "q": "パン＿食べます。",
+        "right": "を",
+        "answers": [
+          "を",
+          "へ",
+          "に"
+        ],
+        "hint": "Mark the direct object."
+      },
+      {
+        "page": "42",
+        "q": "食堂＿ごはんを食べます。",
+        "right": "で",
+        "answers": [
+          "で",
+          "を",
+          "へ"
+        ],
+        "hint": "Where does the action happen?"
+      },
+      {
+        "page": "39",
+        "q": "水を＿。 Choose the natural verb.",
+        "right": "飲みます",
+        "answers": [
+          "飲みます",
+          "読みます",
+          "書きます"
+        ],
+        "hint": "Water is a drink."
+      },
+      {
+        "page": "34",
+        "q": "Which verb means to return home?",
+        "right": "帰ります",
+        "answers": [
+          "帰ります",
+          "行きます",
+          "来ます"
+        ],
+        "hint": "Think of かえります."
+      }
+    ]
+  }
+]

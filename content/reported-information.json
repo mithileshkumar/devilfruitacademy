@@ -1,0 +1,16 @@
+{
+  "id": "2-3",
+  "title": "Reported information",
+  "icon": "聞",
+  "body": "Plain form plus そうだ passes on information. A verb stem plus そうだ describes appearance.",
+  "example": "明日は雨が降るそうだ。• I hear it will rain tomorrow.",
+  "q": "Which means it looks about to rain?",
+  "right": "降りそうだ",
+  "answers": [
+    "降りそうだ",
+    "降るそうだ",
+    "降ったそうだ"
+  ],
+  "pages": [],
+  "hint": "明日は雨が降るそうだ。• I hear it will rain tomorrow. — Plain form plus そうだ passes on information"
+}

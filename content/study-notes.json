@@ -1,0 +1,3558 @@
+[
+  {
+    "pages": [
+      "2"
+    ],
+    "title": "The three scripts",
+    "tip": "Hiragana and katakana each have 46 basic characters. Start with the five vowels.",
+    "rows": [
+      [
+        "漢字",
+        "かんじ",
+        "Kanji represent meanings. 人 means person and 花 means flower."
+      ],
+      [
+        "ひらがな",
+        "Hiragana writes sounds in native words and grammar, as in いす (chair) and かばん (bag)."
+      ],
+      [
+        "カタカナ",
+        "Katakana is common in borrowed words such as オフィス (office) and オレンジ (orange)."
+      ],
+      [
+        "ローマ字",
+        "Rōmaji writes Japanese sounds with Latin letters."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "29",
+      "30"
+    ],
+    "title": "Hiragana chart",
+    "tip": "Read across each row. The particle を is pronounced o. The final ん is a separate sound.",
+    "rows": [],
+    "kana": [
+      {
+        "symbol": "あ",
+        "sound": "a"
+      },
+      {
+        "symbol": "い",
+        "sound": "i"
+      },
+      {
+        "symbol": "う",
+        "sound": "u"
+      },
+      {
+        "symbol": "え",
+        "sound": "e"
+      },
+      {
+        "symbol": "お",
+        "sound": "o"
+      },
+      {
+        "symbol": "か",
+        "sound": "ka"
+      },
+      {
+        "symbol": "き",
+        "sound": "ki"
+      },
+      {
+        "symbol": "く",
+        "sound": "ku"
+      },
+      {
+        "symbol": "け",
+        "sound": "ke"
+      },
+      {
+        "symbol": "こ",
+        "sound": "ko"
+      },
+      {
+        "symbol": "さ",
+        "sound": "sa"
+      },
+      {
+        "symbol": "し",
+        "sound": "shi"
+      },
+      {
+        "symbol": "す",
+        "sound": "su"
+      },
+      {
+        "symbol": "せ",
+        "sound": "se"
+      },
+      {
+        "symbol": "そ",
+        "sound": "so"
+      },
+      {
+        "symbol": "た",
+        "sound": "ta"
+      },
+      {
+        "symbol": "ち",
+        "sound": "chi"
+      },
+      {
+        "symbol": "つ",
+        "sound": "tsu"
+      },
+      {
+        "symbol": "て",
+        "sound": "te"
+      },
+      {
+        "symbol": "と",
+        "sound": "to"
+      },
+      {
+        "symbol": "な",
+        "sound": "na"
+      },
+      {
+        "symbol": "に",
+        "sound": "ni"
+      },
+      {
+        "symbol": "ぬ",
+        "sound": "nu"
+      },
+      {
+        "symbol": "ね",
+        "sound": "ne"
+      },
+      {
+        "symbol": "の",
+        "sound": "no"
+      },
+      {
+        "symbol": "は",
+        "sound": "ha"
+      },
+      {
+        "symbol": "ひ",
+        "sound": "hi"
+      },
+      {
+        "symbol": "ふ",
+        "sound": "fu"
+      },
+      {
+        "symbol": "へ",
+        "sound": "he"
+      },
+      {
+        "symbol": "ほ",
+        "sound": "ho"
+      },
+      {
+        "symbol": "ま",
+        "sound": "ma"
+      },
+      {
+        "symbol": "み",
+        "sound": "mi"
+      },
+      {
+        "symbol": "む",
+        "sound": "mu"
+      },
+      {
+        "symbol": "め",
+        "sound": "me"
+      },
+      {
+        "symbol": "も",
+        "sound": "mo"
+      },
+      {
+        "symbol": "や",
+        "sound": "ya"
+      },
+      {
+        "symbol": "　",
+        "sound": "-"
+      },
+      {
+        "symbol": "ゆ",
+        "sound": "yu"
+      },
+      {
+        "symbol": "　",
+        "sound": "-"
+      },
+      {
+        "symbol": "よ",
+        "sound": "yo"
+      },
+      {
+        "symbol": "ら",
+        "sound": "ra"
+      },
+      {
+        "symbol": "り",
+        "sound": "ri"
+      },
+      {
+        "symbol": "る",
+        "sound": "ru"
+      },
+      {
+        "symbol": "れ",
+        "sound": "re"
+      },
+      {
+        "symbol": "ろ",
+        "sound": "ro"
+      },
+      {
+        "symbol": "わ",
+        "sound": "wa"
+      },
+      {
+        "symbol": "　",
+        "sound": "-"
+      },
+      {
+        "symbol": "　",
+        "sound": "-"
+      },
+      {
+        "symbol": "　",
+        "sound": "-"
+      },
+      {
+        "symbol": "を",
+        "sound": "o"
+      },
+      {
+        "symbol": "ん",
+        "sound": "n"
+      }
+    ]
+  },
+  {
+    "pages": [
+      "31",
+      "32",
+      "33"
+    ],
+    "title": "Writing practice",
+    "tip": "Copy each row twice, then write it from memory. The Hindi sound guides are approximate.",
+    "rows": [
+      [
+        "あ　い　う　え　お",
+        "a · i · u · e · o",
+        "अ इ उ ए ओ"
+      ],
+      [
+        "か　き　く　け　こ",
+        "ka · ki · ku · ke · ko",
+        "का कि कु के को"
+      ],
+      [
+        "さ　し　す　せ　そ",
+        "sa · shi · su · se · so",
+        "सा शि सु से सो"
+      ],
+      [
+        "た　ち　つ　て　と",
+        "ta · chi · tsu · te · to",
+        "ता चि त्सु ते तो"
+      ],
+      [
+        "な　に　ぬ　ね　の",
+        "na · ni · nu · ne · no",
+        "ना नि नु ने नो"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "4"
+    ],
+    "title": "In the classroom",
+    "tip": "",
+    "rows": [
+      [
+        "始めましょう。",
+        "はじめましょう",
+        "Let’s begin."
+      ],
+      [
+        "終わりましょう。",
+        "おわりましょう",
+        "Let’s finish."
+      ],
+      [
+        "休みましょう。",
+        "やすみましょう",
+        "Let’s take a break."
+      ],
+      [
+        "分かりますか。",
+        "わかりますか",
+        "Do you understand?"
+      ],
+      [
+        "はい、分かります。",
+        "Yes, I understand."
+      ],
+      [
+        "いいえ、分かりません。",
+        "No, I don’t understand."
+      ],
+      [
+        "もう一度お願いします。",
+        "もういちど おねがいします",
+        "Once more, please."
+      ],
+      [
+        "いいです。",
+        "That’s fine."
+      ],
+      [
+        "違います。",
+        "ちがいます",
+        "That’s incorrect."
+      ],
+      [
+        "名前",
+        "なまえ",
+        "Name"
+      ],
+      [
+        "試験・宿題",
+        "しけん・しゅくだい",
+        "Test · homework"
+      ],
+      [
+        "質問・答え・例",
+        "しつもん・こたえ・れい",
+        "Question · answer · example"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "4"
+    ],
+    "title": "Everyday greetings",
+    "tip": "",
+    "rows": [
+      [
+        "おはようございます。",
+        "Good morning."
+      ],
+      [
+        "こんにちは。",
+        "Hello, good afternoon."
+      ],
+      [
+        "こんばんは。",
+        "Good evening."
+      ],
+      [
+        "おやすみなさい。",
+        "Good night."
+      ],
+      [
+        "さようなら。",
+        "Goodbye."
+      ],
+      [
+        "ありがとうございます。",
+        "Thank you."
+      ],
+      [
+        "すみません。",
+        "Excuse me, sorry."
+      ],
+      [
+        "お願いします。",
+        "おねがいします",
+        "Please."
+      ],
+      [
+        "お元気ですか。",
+        "おげんきですか",
+        "How are you?"
+      ],
+      [
+        "はい、元気です。",
+        "Yes, I’m well."
+      ],
+      [
+        "元気じゃありません。",
+        "I’m not feeling well."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "5"
+    ],
+    "title": "Visiting, dining & returning home",
+    "tip": "",
+    "rows": [
+      [
+        "じゃ、また。",
+        "See you again."
+      ],
+      [
+        "また明日。",
+        "また あした",
+        "See you tomorrow."
+      ],
+      [
+        "失礼します。",
+        "しつれいします",
+        "Excuse me when entering or leaving."
+      ],
+      [
+        "お邪魔します。",
+        "おじゃまします",
+        "Said when entering someone’s home."
+      ],
+      [
+        "いただきます。",
+        "Before starting a meal."
+      ],
+      [
+        "ごちそうさまでした。",
+        "Thanks for the meal."
+      ],
+      [
+        "行ってきます。",
+        "いってきます",
+        "I’m heading out."
+      ],
+      [
+        "行ってらっしゃい。",
+        "いってらっしゃい",
+        "See you when you get back."
+      ],
+      [
+        "ただいま。",
+        "I’m home."
+      ],
+      [
+        "お帰りなさい。",
+        "おかえりなさい",
+        "Welcome back."
+      ],
+      [
+        "ようこそ。",
+        "Welcome."
+      ],
+      [
+        "いらっしゃいませ。",
+        "Welcome to a shop."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "5"
+    ],
+    "title": "Courtesy & conversation",
+    "tip": "",
+    "rows": [
+      [
+        "おめでとうございます。",
+        "Congratulations."
+      ],
+      [
+        "こちらこそ。",
+        "Likewise."
+      ],
+      [
+        "もしもし。",
+        "Hello on the phone."
+      ],
+      [
+        "お久しぶりです。",
+        "おひさしぶりです",
+        "Long time no see."
+      ],
+      [
+        "ごめんなさい。",
+        "I’m sorry."
+      ],
+      [
+        "申し訳ありません。",
+        "もうしわけありません",
+        "Formal apology."
+      ],
+      [
+        "お疲れさまでした。",
+        "おつかれさまでした",
+        "Thank you for your work."
+      ],
+      [
+        "ちょっと待ってください。",
+        "ちょっと まってください",
+        "Please wait a moment."
+      ],
+      [
+        "気をつけてください。",
+        "きをつけてください",
+        "Take care."
+      ],
+      [
+        "お大事に。",
+        "おだいじに",
+        "Get well soon."
+      ],
+      [
+        "お先に失礼します。",
+        "おさきに しつれいします",
+        "Excuse me for leaving before you."
+      ],
+      [
+        "どうしましたか。",
+        "What happened?"
+      ],
+      [
+        "お誕生日おめでとう。",
+        "おたんじょうび おめでとう",
+        "Happy birthday!"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "1"
+    ],
+    "title": "Counting to 99",
+    "tip": "Build 21 as two tens and one. The reading of 4, 7 or 9 can change with the counter.",
+    "rows": [
+      [
+        "零",
+        "れい・ゼロ",
+        "0"
+      ],
+      [
+        "一",
+        "いち",
+        "1"
+      ],
+      [
+        "二",
+        "に",
+        "2"
+      ],
+      [
+        "三",
+        "さん",
+        "3"
+      ],
+      [
+        "四",
+        "よん・し",
+        "4"
+      ],
+      [
+        "五",
+        "ご",
+        "5"
+      ],
+      [
+        "六",
+        "ろく",
+        "6"
+      ],
+      [
+        "七",
+        "なな・しち",
+        "7"
+      ],
+      [
+        "八",
+        "はち",
+        "8"
+      ],
+      [
+        "九",
+        "きゅう・く",
+        "9"
+      ],
+      [
+        "十",
+        "じゅう",
+        "10"
+      ],
+      [
+        "十一",
+        "じゅういち",
+        "11"
+      ],
+      [
+        "二十",
+        "にじゅう",
+        "20"
+      ],
+      [
+        "二十一",
+        "にじゅういち",
+        "21"
+      ],
+      [
+        "三十三",
+        "さんじゅうさん",
+        "33"
+      ],
+      [
+        "四十五",
+        "よんじゅうご",
+        "45"
+      ],
+      [
+        "六十九",
+        "ろくじゅうきゅう",
+        "69"
+      ],
+      [
+        "八十六",
+        "はちじゅうろく",
+        "86"
+      ],
+      [
+        "九十九",
+        "きゅうじゅうきゅう",
+        "99"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "1"
+    ],
+    "title": "Hundreds & thousands",
+    "tip": "",
+    "rows": [
+      [
+        "百",
+        "ひゃく",
+        "100"
+      ],
+      [
+        "二百",
+        "にひゃく",
+        "200"
+      ],
+      [
+        "三百",
+        "さんびゃく",
+        "300"
+      ],
+      [
+        "四百",
+        "よんひゃく",
+        "400"
+      ],
+      [
+        "五百",
+        "ごひゃく",
+        "500"
+      ],
+      [
+        "六百",
+        "ろっぴゃく",
+        "600"
+      ],
+      [
+        "七百",
+        "ななひゃく",
+        "700"
+      ],
+      [
+        "八百",
+        "はっぴゃく",
+        "800"
+      ],
+      [
+        "九百",
+        "きゅうひゃく",
+        "900"
+      ],
+      [
+        "二百二十一",
+        "にひゃくにじゅういち",
+        "221"
+      ],
+      [
+        "三百六十九",
+        "さんびゃくろくじゅうきゅう",
+        "369"
+      ],
+      [
+        "千",
+        "せん",
+        "1,000"
+      ],
+      [
+        "二千",
+        "にせん",
+        "2,000"
+      ],
+      [
+        "三千",
+        "さんぜん",
+        "3,000"
+      ],
+      [
+        "四千",
+        "よんせん",
+        "4,000"
+      ],
+      [
+        "五千",
+        "ごせん",
+        "5,000"
+      ],
+      [
+        "六千",
+        "ろくせん",
+        "6,000"
+      ],
+      [
+        "七千",
+        "ななせん",
+        "7,000"
+      ],
+      [
+        "八千",
+        "はっせん",
+        "8,000"
+      ],
+      [
+        "九千",
+        "きゅうせん",
+        "9,000"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "6"
+    ],
+    "title": "Large numbers, decimals & fractions",
+    "tip": "Group large numbers by four digits. For fractions read the denominator, then 分の, then the numerator.",
+    "rows": [
+      [
+        "千一",
+        "せんいち",
+        "1,001"
+      ],
+      [
+        "千二百八十三",
+        "せんにひゃくはちじゅうさん",
+        "1,283"
+      ],
+      [
+        "九千九百九十九",
+        "きゅうせんきゅうひゃくきゅうじゅうきゅう",
+        "9,999"
+      ],
+      [
+        "一万",
+        "いちまん",
+        "10,000"
+      ],
+      [
+        "十万",
+        "じゅうまん",
+        "100,000"
+      ],
+      [
+        "百万",
+        "ひゃくまん",
+        "1,000,000"
+      ],
+      [
+        "千万",
+        "せんまん",
+        "10,000,000"
+      ],
+      [
+        "一億",
+        "いちおく",
+        "100,000,000"
+      ],
+      [
+        "一点二",
+        "いってんに",
+        "1.2"
+      ],
+      [
+        "四点六三",
+        "よんてんろくさん",
+        "4.63"
+      ],
+      [
+        "七点零四",
+        "ななてんれいよん",
+        "7.04"
+      ],
+      [
+        "二分の一",
+        "にぶんのいち",
+        "One half"
+      ],
+      [
+        "七分の四",
+        "ななぶんのよん",
+        "Four sevenths"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "7"
+    ],
+    "title": "My family and someone else’s",
+    "tip": "When talking to others, use the first form for your own family and the second for theirs.",
+    "rows": [
+      [
+        "祖父母・ご祖父母",
+        "そふぼ・ごそふぼ",
+        "Grandparents"
+      ],
+      [
+        "祖父・おじいさん",
+        "そふ・おじいさん",
+        "Grandfather"
+      ],
+      [
+        "祖母・おばあさん",
+        "そぼ・おばあさん",
+        "Grandmother"
+      ],
+      [
+        "両親・ご両親",
+        "りょうしん・ごりょうしん",
+        "Parents"
+      ],
+      [
+        "母・お母さん",
+        "はは・おかあさん",
+        "Mother"
+      ],
+      [
+        "父・お父さん",
+        "ちち・おとうさん",
+        "Father"
+      ],
+      [
+        "兄弟・ご兄弟",
+        "きょうだい・ごきょうだい",
+        "Siblings"
+      ],
+      [
+        "兄・お兄さん",
+        "あに・おにいさん",
+        "Older brother"
+      ],
+      [
+        "姉・お姉さん",
+        "あね・おねえさん",
+        "Older sister"
+      ],
+      [
+        "弟・弟さん",
+        "おとうと・おとうとさん",
+        "Younger brother"
+      ],
+      [
+        "妹・妹さん",
+        "いもうと・いもうとさん",
+        "Younger sister"
+      ],
+      [
+        "夫婦・ご夫婦",
+        "ふうふ・ごふうふ",
+        "Married couple"
+      ],
+      [
+        "夫・ご主人",
+        "おっと・ごしゅじん",
+        "Husband"
+      ],
+      [
+        "妻・奥さん",
+        "つま・おくさん",
+        "Wife"
+      ],
+      [
+        "子供・お子さん",
+        "こども・おこさん",
+        "Child"
+      ],
+      [
+        "息子・息子さん",
+        "むすこ・むすこさん",
+        "Son"
+      ],
+      [
+        "娘・娘さん",
+        "むすめ・むすめさん",
+        "Daughter"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "7"
+    ],
+    "title": "Age",
+    "tip": "",
+    "rows": [
+      [
+        "一歳",
+        "いっさい",
+        "1 year old"
+      ],
+      [
+        "二歳",
+        "にさい",
+        "2"
+      ],
+      [
+        "三歳",
+        "さんさい",
+        "3"
+      ],
+      [
+        "四歳",
+        "よんさい",
+        "4"
+      ],
+      [
+        "五歳",
+        "ごさい",
+        "5"
+      ],
+      [
+        "六歳",
+        "ろくさい",
+        "6"
+      ],
+      [
+        "七歳",
+        "ななさい",
+        "7"
+      ],
+      [
+        "八歳",
+        "はっさい",
+        "8"
+      ],
+      [
+        "九歳",
+        "きゅうさい",
+        "9"
+      ],
+      [
+        "十歳",
+        "じゅっさい",
+        "10"
+      ],
+      [
+        "十一歳",
+        "じゅういっさい",
+        "11"
+      ],
+      [
+        "二十歳",
+        "はたち",
+        "20"
+      ],
+      [
+        "二十三歳",
+        "にじゅうさんさい",
+        "23"
+      ],
+      [
+        "四十歳",
+        "よんじゅっさい",
+        "40"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "3"
+    ],
+    "title": "Names & introductions",
+    "tip": "",
+    "rows": [
+      [
+        "～さん",
+        "Respectful name suffix. Do not add it to your own name."
+      ],
+      [
+        "～ちゃん",
+        "Affectionate suffix, often for children."
+      ],
+      [
+        "初めまして。",
+        "はじめまして",
+        "Nice to meet you for the first time."
+      ],
+      [
+        "私の名前は～です。",
+        "わたしの なまえは～です",
+        "My name is …"
+      ],
+      [
+        "私はインド人です。",
+        "わたしは インドじんです",
+        "I’m Indian."
+      ],
+      [
+        "どうぞよろしくお願いします。",
+        "どうぞよろしくおねがいします",
+        "Polite closing to an introduction."
+      ],
+      [
+        "丸・ばつ",
+        "まる・ばつ",
+        "Correct ○ · incorrect ×"
+      ],
+      [
+        "満点",
+        "まんてん",
+        "Full marks"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "3",
+      "11"
+    ],
+    "title": "Countries, people & languages",
+    "tip": "Add 人 (じん) for nationality and 語 (ご) for language. Language names can differ from country names. 英語 is read えいご. These are examples, not exhaustive language lists.",
+    "rows": [
+      [
+        "日本・日本人・日本語",
+        "にほん・にほんじん・にほんご",
+        "Japan · Japanese"
+      ],
+      [
+        "インド・インド人・ヒンディー語",
+        "India · Hindi"
+      ],
+      [
+        "イタリア・イタリア人・イタリア語",
+        "Italy · Italian"
+      ],
+      [
+        "ドイツ・ドイツ人・ドイツ語",
+        "Germany · German"
+      ],
+      [
+        "アメリカ・アメリカ人・英語",
+        "USA · English"
+      ],
+      [
+        "イギリス・イギリス人・英語",
+        "UK · English"
+      ],
+      [
+        "イラン・イラン人・ペルシャ語",
+        "Iran · Persian"
+      ],
+      [
+        "インドネシア・インドネシア人・インドネシア語",
+        "Indonesia · Indonesian"
+      ],
+      [
+        "エジプト・エジプト人・アラビア語",
+        "Egypt · Arabic"
+      ],
+      [
+        "オーストラリア・オーストラリア人・英語",
+        "Australia · English"
+      ],
+      [
+        "カナダ・カナダ人・英語・フランス語",
+        "Canada · English and French"
+      ],
+      [
+        "韓国・韓国人・韓国語",
+        "かんこく・かんこくじん・かんこくご",
+        "South Korea · Korean"
+      ],
+      [
+        "サウジアラビア・サウジアラビア人・アラビア語",
+        "Saudi Arabia · Arabic"
+      ],
+      [
+        "シンガポール・シンガポール人・英語",
+        "Singapore · English"
+      ],
+      [
+        "スペイン・スペイン人・スペイン語",
+        "Spain · Spanish"
+      ],
+      [
+        "タイ・タイ人・タイ語",
+        "Thailand · Thai"
+      ],
+      [
+        "中国・中国人・中国語",
+        "ちゅうごく・ちゅうごくじん・ちゅうごくご",
+        "China · Chinese"
+      ],
+      [
+        "フランス・フランス人・フランス語",
+        "France · French"
+      ],
+      [
+        "フィリピン・フィリピン人・フィリピノ語",
+        "Philippines · Filipino"
+      ],
+      [
+        "ブラジル・ブラジル人・ポルトガル語",
+        "Brazil · Portuguese"
+      ],
+      [
+        "ベトナム・ベトナム人・ベトナム語",
+        "Vietnam · Vietnamese"
+      ],
+      [
+        "マレーシア・マレーシア人・マレー語",
+        "Malaysia · Malay"
+      ],
+      [
+        "メキシコ・メキシコ人・スペイン語",
+        "Mexico · Spanish"
+      ],
+      [
+        "ロシア・ロシア人・ロシア語",
+        "Russia · Russian"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "9"
+    ],
+    "title": "People, jobs & schools",
+    "tip": "",
+    "rows": [
+      [
+        "私",
+        "わたし",
+        "I, me"
+      ],
+      [
+        "あなた",
+        "You"
+      ],
+      [
+        "あの人・あの方",
+        "あのひと・あのかた",
+        "That person · polite form"
+      ],
+      [
+        "～人",
+        "じん",
+        "Nationality suffix"
+      ],
+      [
+        "先生",
+        "せんせい",
+        "Teacher or instructor as a title"
+      ],
+      [
+        "教師",
+        "きょうし",
+        "Teacher as an occupation"
+      ],
+      [
+        "学生",
+        "がくせい",
+        "Student"
+      ],
+      [
+        "会社員",
+        "かいしゃいん",
+        "Company employee"
+      ],
+      [
+        "社員",
+        "しゃいん",
+        "Employee of a named company"
+      ],
+      [
+        "銀行員",
+        "ぎんこういん",
+        "Bank employee"
+      ],
+      [
+        "医者",
+        "いしゃ",
+        "Doctor"
+      ],
+      [
+        "研究者",
+        "けんきゅうしゃ",
+        "Researcher"
+      ],
+      [
+        "大学",
+        "だいがく",
+        "University"
+      ],
+      [
+        "病院",
+        "びょういん",
+        "Hospital"
+      ],
+      [
+        "誰・どなた",
+        "だれ・どなた",
+        "Who · polite form"
+      ],
+      [
+        "何歳・おいくつ",
+        "なんさい・おいくつ",
+        "How old · polite form"
+      ],
+      [
+        "はい・いいえ",
+        "Yes · no"
+      ],
+      [
+        "おいくつですか。",
+        "How old are you?"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "10"
+    ],
+    "title": "Meeting someone",
+    "tip": "",
+    "rows": [
+      [
+        "初めまして。",
+        "はじめまして",
+        "Nice to meet you."
+      ],
+      [
+        "～から来ました。",
+        "～からきました",
+        "I come from …"
+      ],
+      [
+        "インドから来ました。",
+        "I’m from India."
+      ],
+      [
+        "どうぞよろしく。",
+        "Pleased to meet you."
+      ],
+      [
+        "失礼ですが、",
+        "しつれいですが",
+        "Excuse me, may I ask …"
+      ],
+      [
+        "お名前は？",
+        "おなまえは",
+        "What’s your name?"
+      ],
+      [
+        "こちらは～さんです。",
+        "This is …"
+      ],
+      [
+        "神戸病院",
+        "こうべびょういん",
+        "Kobe Hospital"
+      ],
+      [
+        "さくら大学",
+        "さくらだいがく",
+        "Sakura University"
+      ],
+      [
+        "富士大学",
+        "ふじだいがく",
+        "Fuji University"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "14"
+    ],
+    "title": "Statements & negatives",
+    "tip": "The topic marker は sounds like wa. Negate a noun with じゃありません or the more formal ではありません.",
+    "rows": [
+      [
+        "名詞１は名詞２です。",
+        "Noun 1 is noun 2."
+      ],
+      [
+        "私は学生です。",
+        "わたしは がくせいです",
+        "I’m a student."
+      ],
+      [
+        "私はインド人です。",
+        "I’m Indian."
+      ],
+      [
+        "田中さんは銀行員です。",
+        "たなかさんは ぎんこういんです",
+        "Tanaka is a bank employee."
+      ],
+      [
+        "木村さんは医者です。",
+        "きむらさんは いしゃです",
+        "Kimura is a doctor."
+      ],
+      [
+        "私は学生じゃありません。",
+        "I’m not a student."
+      ],
+      [
+        "田中さんは銀行員ではありません。",
+        "Tanaka isn’t a bank employee."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "15"
+    ],
+    "title": "Questions, inclusion & belonging",
+    "tip": "か makes a question. も replaces は to mean also. の links two nouns, with the more specific description first.",
+    "rows": [
+      [
+        "あなたは学生ですか。",
+        "Are you a student?"
+      ],
+      [
+        "はい、学生です。",
+        "Yes, I am."
+      ],
+      [
+        "いいえ、学生じゃありません。",
+        "No, I’m not."
+      ],
+      [
+        "あの方はどなたですか。",
+        "あのかたは どなたですか",
+        "Who is that person?"
+      ],
+      [
+        "研究者ですか。",
+        "けんきゅうしゃですか",
+        "Are you a researcher?"
+      ],
+      [
+        "木村さんも会社員です。",
+        "Kimura is also a company employee."
+      ],
+      [
+        "私は大学の学生です。",
+        "I’m a university student."
+      ],
+      [
+        "田中さんは会社の社員です。",
+        "Tanaka works for the company."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "17"
+    ],
+    "title": "Things on your desk",
+    "tip": "",
+    "rows": [
+      [
+        "これ・それ・あれ",
+        "This · that near you · that over there"
+      ],
+      [
+        "この・その・あの",
+        "This · that · that over there, before a noun"
+      ],
+      [
+        "本",
+        "ほん",
+        "Book"
+      ],
+      [
+        "辞書",
+        "じしょ",
+        "Dictionary"
+      ],
+      [
+        "雑誌",
+        "ざっし",
+        "Magazine"
+      ],
+      [
+        "新聞",
+        "しんぶん",
+        "Newspaper"
+      ],
+      [
+        "ノート",
+        "Notebook"
+      ],
+      [
+        "手帳",
+        "てちょう",
+        "Pocket organizer"
+      ],
+      [
+        "名刺",
+        "めいし",
+        "Business card"
+      ],
+      [
+        "カード",
+        "Card"
+      ],
+      [
+        "鉛筆",
+        "えんぴつ",
+        "Pencil"
+      ],
+      [
+        "ボールペン",
+        "Ballpoint pen"
+      ],
+      [
+        "シャープペンシル",
+        "Mechanical pencil"
+      ],
+      [
+        "鍵",
+        "かぎ",
+        "Key"
+      ],
+      [
+        "時計",
+        "とけい",
+        "Watch or clock"
+      ],
+      [
+        "傘",
+        "かさ",
+        "Umbrella"
+      ],
+      [
+        "かばん",
+        "Bag"
+      ],
+      [
+        "テレビ",
+        "Television"
+      ],
+      [
+        "ラジオ",
+        "Radio"
+      ],
+      [
+        "カメラ",
+        "Camera"
+      ],
+      [
+        "コンピューター",
+        "Computer"
+      ],
+      [
+        "車",
+        "くるま",
+        "Car"
+      ],
+      [
+        "机",
+        "つくえ",
+        "Desk"
+      ],
+      [
+        "椅子",
+        "いす",
+        "Chair"
+      ],
+      [
+        "チョコレート",
+        "Chocolate"
+      ],
+      [
+        "コーヒー",
+        "Coffee"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "18"
+    ],
+    "title": "Giving & receiving",
+    "tip": "",
+    "rows": [
+      [
+        "お土産",
+        "おみやげ",
+        "Souvenir or gift"
+      ],
+      [
+        "英語",
+        "えいご",
+        "English"
+      ],
+      [
+        "日本語",
+        "にほんご",
+        "Japanese"
+      ],
+      [
+        "何",
+        "なん",
+        "What"
+      ],
+      [
+        "あのう",
+        "Um, excuse me …"
+      ],
+      [
+        "えっ",
+        "Oh? What?"
+      ],
+      [
+        "どうぞ。",
+        "Here you are."
+      ],
+      [
+        "どうもありがとうございます。",
+        "Thank you very much."
+      ],
+      [
+        "そうですか。",
+        "I see."
+      ],
+      [
+        "違います。",
+        "ちがいます",
+        "That’s not right."
+      ],
+      [
+        "これからお世話になります。",
+        "これからおせわになります",
+        "Thank you in advance for your support."
+      ],
+      [
+        "こちらこそよろしくお願いします。",
+        "Likewise, pleased to meet you."
+      ],
+      [
+        "どういたしまして。",
+        "You’re welcome."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "16"
+    ],
+    "title": "Fruit",
+    "tip": "",
+    "rows": [
+      [
+        "りんご",
+        "Apple"
+      ],
+      [
+        "マンゴー",
+        "Mango"
+      ],
+      [
+        "バナナ",
+        "Banana"
+      ],
+      [
+        "みかん",
+        "Mandarin orange"
+      ],
+      [
+        "いちご",
+        "Strawberry"
+      ],
+      [
+        "ざくろ",
+        "Pomegranate"
+      ],
+      [
+        "柿",
+        "かき",
+        "Persimmon"
+      ],
+      [
+        "パイナップル",
+        "Pineapple"
+      ],
+      [
+        "桃",
+        "もも",
+        "Peach"
+      ],
+      [
+        "すいか",
+        "Watermelon"
+      ],
+      [
+        "メロン",
+        "Melon"
+      ],
+      [
+        "梨",
+        "なし",
+        "Pear"
+      ],
+      [
+        "ぶどう",
+        "Grapes"
+      ],
+      [
+        "グアバ",
+        "Guava"
+      ],
+      [
+        "さくらんぼ",
+        "Cherry"
+      ],
+      [
+        "レモン",
+        "Lemon"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "16"
+    ],
+    "title": "Vegetables & colours",
+    "tip": "",
+    "rows": [
+      [
+        "玉ねぎ",
+        "たまねぎ",
+        "Onion"
+      ],
+      [
+        "じゃがいも",
+        "Potato"
+      ],
+      [
+        "トマト",
+        "Tomato"
+      ],
+      [
+        "しょうが",
+        "Ginger"
+      ],
+      [
+        "にんにく",
+        "Garlic"
+      ],
+      [
+        "豆",
+        "まめ",
+        "Beans"
+      ],
+      [
+        "オクラ",
+        "Okra"
+      ],
+      [
+        "ほうれん草",
+        "ほうれんそう",
+        "Spinach"
+      ],
+      [
+        "キャベツ",
+        "Cabbage"
+      ],
+      [
+        "にんじん",
+        "Carrot"
+      ],
+      [
+        "大根",
+        "だいこん",
+        "Radish"
+      ],
+      [
+        "きゅうり",
+        "Cucumber"
+      ],
+      [
+        "なす",
+        "Eggplant"
+      ],
+      [
+        "ピーマン",
+        "Green pepper"
+      ],
+      [
+        "赤",
+        "あか",
+        "Red"
+      ],
+      [
+        "ピンク・桃色",
+        "ピンク・ももいろ",
+        "Pink"
+      ],
+      [
+        "青",
+        "あお",
+        "Blue"
+      ],
+      [
+        "黄色",
+        "きいろ",
+        "Yellow"
+      ],
+      [
+        "黒",
+        "くろ",
+        "Black"
+      ],
+      [
+        "白",
+        "しろ",
+        "White"
+      ],
+      [
+        "紫",
+        "むらさき",
+        "Purple"
+      ],
+      [
+        "オレンジ色",
+        "オレンジいろ",
+        "Orange"
+      ],
+      [
+        "緑",
+        "みどり",
+        "Green"
+      ],
+      [
+        "茶色",
+        "ちゃいろ",
+        "Brown"
+      ],
+      [
+        "灰色",
+        "はいいろ",
+        "Grey"
+      ],
+      [
+        "金色",
+        "きんいろ",
+        "Gold"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "19"
+    ],
+    "title": "Pointing to objects",
+    "tip": "これ stands alone. この must be followed by a noun. The same distinction applies to それ and その, あれ and あの.",
+    "rows": [
+      [
+        "これは本です。",
+        "これは ほんです",
+        "This is a book."
+      ],
+      [
+        "それは何ですか。",
+        "それは なんですか",
+        "What is that?"
+      ],
+      [
+        "あれは鉛筆です。",
+        "That over there is a pencil."
+      ],
+      [
+        "これは雑誌ですか。",
+        "Is this a magazine?"
+      ],
+      [
+        "いいえ、新聞です。",
+        "No, it’s a newspaper."
+      ],
+      [
+        "この本は私のです。",
+        "This book is mine."
+      ],
+      [
+        "あの人は誰ですか。",
+        "Who is that person over there?"
+      ],
+      [
+        "はい、そうです。",
+        "Yes, that’s right."
+      ],
+      [
+        "いいえ、違います。",
+        "No, that’s not right."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "20"
+    ],
+    "title": "Choices & ownership",
+    "tip": "Repeat か after each alternative. When the object is clear, omit the noun after の.",
+    "rows": [
+      [
+        "これはボールペンですか、鉛筆ですか。",
+        "Is this a pen or a pencil?"
+      ],
+      [
+        "それは雑誌ですか、辞書ですか。",
+        "Is that a magazine or a dictionary?"
+      ],
+      [
+        "この本は誰のですか。",
+        "このほんは だれのですか",
+        "Whose book is this?"
+      ],
+      [
+        "田中さんのです。",
+        "It’s Tanaka’s."
+      ],
+      [
+        "何の本ですか。",
+        "なんの ほんですか",
+        "What is the book about?"
+      ],
+      [
+        "コンピューターの本です。",
+        "A book about computers."
+      ],
+      [
+        "これはどこの車ですか。",
+        "Where is this car from?"
+      ],
+      [
+        "そうですか。",
+        "I see."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "21"
+    ],
+    "title": "Finding your way",
+    "tip": "",
+    "rows": [
+      [
+        "ここ・そこ・あそこ",
+        "Here · there by you · over there"
+      ],
+      [
+        "どこ",
+        "Where?"
+      ],
+      [
+        "こちら・そちら・あちら",
+        "This way · that way · over there, politely"
+      ],
+      [
+        "どちら",
+        "Which way or where, politely"
+      ],
+      [
+        "教室",
+        "きょうしつ",
+        "Classroom"
+      ],
+      [
+        "食堂",
+        "しょくどう",
+        "Dining hall"
+      ],
+      [
+        "事務所",
+        "じむしょ",
+        "Office"
+      ],
+      [
+        "会議室",
+        "かいぎしつ",
+        "Meeting room"
+      ],
+      [
+        "受付",
+        "うけつけ",
+        "Reception"
+      ],
+      [
+        "ロビー",
+        "Lobby"
+      ],
+      [
+        "部屋",
+        "へや",
+        "Room"
+      ],
+      [
+        "トイレ・お手洗い",
+        "トイレ・おてあらい",
+        "Restroom"
+      ],
+      [
+        "階段",
+        "かいだん",
+        "Stairs"
+      ],
+      [
+        "エレベーター",
+        "Elevator"
+      ],
+      [
+        "エスカレーター",
+        "Escalator"
+      ],
+      [
+        "自動販売機",
+        "じどうはんばいき",
+        "Vending machine"
+      ],
+      [
+        "電話",
+        "でんわ",
+        "Telephone"
+      ],
+      [
+        "国",
+        "くに",
+        "Country"
+      ],
+      [
+        "会社",
+        "かいしゃ",
+        "Company"
+      ],
+      [
+        "うち",
+        "Home"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "22"
+    ],
+    "title": "At the department store",
+    "tip": "",
+    "rows": [
+      [
+        "靴",
+        "くつ",
+        "Shoes"
+      ],
+      [
+        "ネクタイ",
+        "Necktie"
+      ],
+      [
+        "ワイン",
+        "Wine"
+      ],
+      [
+        "売り場",
+        "うりば",
+        "Sales counter"
+      ],
+      [
+        "地下",
+        "ちか",
+        "Basement"
+      ],
+      [
+        "～階",
+        "かい・がい",
+        "Floor"
+      ],
+      [
+        "何階",
+        "なんがい",
+        "Which floor?"
+      ],
+      [
+        "円",
+        "えん",
+        "Yen"
+      ],
+      [
+        "いくら",
+        "How much?"
+      ],
+      [
+        "百・千・万",
+        "ひゃく・せん・まん",
+        "Hundred · thousand · ten thousand"
+      ],
+      [
+        "すみません。",
+        "Excuse me."
+      ],
+      [
+        "どうも。",
+        "Thanks."
+      ],
+      [
+        "いらっしゃいませ。",
+        "Welcome."
+      ],
+      [
+        "～を見せてください。",
+        "～をみせてください",
+        "Please show me …"
+      ],
+      [
+        "じゃ、これをください。",
+        "Then I’ll take this one."
+      ],
+      [
+        "イタリア・スイス・フランス",
+        "Italy · Switzerland · France"
+      ],
+      [
+        "ジャカルタ・バンコク・ベルリン",
+        "Jakarta · Bangkok · Berlin"
+      ],
+      [
+        "新大阪",
+        "しんおおさか",
+        "Shin-Osaka Station"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "23"
+    ],
+    "title": "Asking where",
+    "tip": "どこ or the more polite どちら can ask about a place, country, school or company.",
+    "rows": [
+      [
+        "ここは教室です。",
+        "This is a classroom."
+      ],
+      [
+        "教室はここです。",
+        "The classroom is here."
+      ],
+      [
+        "会議室は二階です。",
+        "かいぎしつは にかいです",
+        "The meeting room is on the second floor."
+      ],
+      [
+        "田中さんは事務所です。",
+        "Tanaka is in the office."
+      ],
+      [
+        "事務所はどこですか。",
+        "Where is the office?"
+      ],
+      [
+        "あそこです。",
+        "Over there."
+      ],
+      [
+        "電話はどちらですか。",
+        "Where is the phone, please?"
+      ],
+      [
+        "お国はどちらですか。",
+        "What country are you from?"
+      ],
+      [
+        "インドです。",
+        "India."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "24"
+    ],
+    "title": "Origin & prices",
+    "tip": "",
+    "rows": [
+      [
+        "これは日本のかばんです。",
+        "This is a Japanese bag."
+      ],
+      [
+        "あれはどこの靴ですか。",
+        "Where are those shoes from?"
+      ],
+      [
+        "スイスのです。",
+        "They’re from Switzerland."
+      ],
+      [
+        "このかばんはいくらですか。",
+        "How much is this bag?"
+      ],
+      [
+        "二千五百円です。",
+        "にせんごひゃくえんです",
+        "It’s 2,500 yen."
+      ],
+      [
+        "その傘はいくらですか。",
+        "How much is that umbrella?"
+      ],
+      [
+        "二千円です。",
+        "にせんえんです",
+        "It’s 2,000 yen."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "8"
+    ],
+    "title": "Weekdays & weather",
+    "tip": "",
+    "rows": [
+      [
+        "日曜日",
+        "にちようび",
+        "Sunday"
+      ],
+      [
+        "月曜日",
+        "げつようび",
+        "Monday"
+      ],
+      [
+        "火曜日",
+        "かようび",
+        "Tuesday"
+      ],
+      [
+        "水曜日",
+        "すいようび",
+        "Wednesday"
+      ],
+      [
+        "木曜日",
+        "もくようび",
+        "Thursday"
+      ],
+      [
+        "金曜日",
+        "きんようび",
+        "Friday"
+      ],
+      [
+        "土曜日",
+        "どようび",
+        "Saturday"
+      ],
+      [
+        "何曜日",
+        "なんようび",
+        "What day of the week?"
+      ],
+      [
+        "天気",
+        "てんき",
+        "Weather"
+      ],
+      [
+        "雨",
+        "あめ",
+        "Rain"
+      ],
+      [
+        "曇り",
+        "くもり",
+        "Cloudy"
+      ],
+      [
+        "晴れ",
+        "はれ",
+        "Clear or sunny"
+      ],
+      [
+        "雪",
+        "ゆき",
+        "Snow"
+      ],
+      [
+        "暑い",
+        "あつい",
+        "Hot weather"
+      ],
+      [
+        "寒い",
+        "さむい",
+        "Cold weather"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "8"
+    ],
+    "title": "Months",
+    "tip": "Notice 四月 (しがつ), 七月 (しちがつ) and 九月 (くがつ).",
+    "rows": [
+      [
+        "1月",
+        "いちがつ",
+        "January"
+      ],
+      [
+        "2月",
+        "にがつ",
+        "February"
+      ],
+      [
+        "3月",
+        "さんがつ",
+        "March"
+      ],
+      [
+        "4月",
+        "しがつ",
+        "April"
+      ],
+      [
+        "5月",
+        "ごがつ",
+        "May"
+      ],
+      [
+        "6月",
+        "ろくがつ",
+        "June"
+      ],
+      [
+        "7月",
+        "しちがつ",
+        "July"
+      ],
+      [
+        "8月",
+        "はちがつ",
+        "August"
+      ],
+      [
+        "9月",
+        "くがつ",
+        "September"
+      ],
+      [
+        "10月",
+        "じゅうがつ",
+        "October"
+      ],
+      [
+        "11月",
+        "じゅういちがつ",
+        "November"
+      ],
+      [
+        "12月",
+        "じゅうにがつ",
+        "December"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "12"
+    ],
+    "title": "Hours & minutes",
+    "tip": "",
+    "rows": [
+      [
+        "午前・午後",
+        "ごぜん・ごご",
+        "a.m. · p.m."
+      ],
+      [
+        "何時・何分",
+        "なんじ・なんぷん",
+        "What hour · how many minutes?"
+      ],
+      [
+        "一時・二時・三時",
+        "いちじ・にじ・さんじ",
+        "1 · 2 · 3 o’clock"
+      ],
+      [
+        "四時・五時・六時",
+        "よじ・ごじ・ろくじ",
+        "4 · 5 · 6 o’clock"
+      ],
+      [
+        "七時・八時・九時",
+        "しちじ・はちじ・くじ",
+        "7 · 8 · 9 o’clock"
+      ],
+      [
+        "十時・十一時・十二時",
+        "じゅうじ・じゅういちじ・じゅうにじ",
+        "10 · 11 · 12 o’clock"
+      ],
+      [
+        "一分・二分・三分",
+        "いっぷん・にふん・さんぷん",
+        "1 · 2 · 3 minutes"
+      ],
+      [
+        "四分・五分・六分",
+        "よんぷん・ごふん・ろっぷん",
+        "4 · 5 · 6 minutes"
+      ],
+      [
+        "七分・八分・九分",
+        "ななふん・はっぷん・きゅうふん",
+        "7 · 8 · 9 minutes"
+      ],
+      [
+        "十分",
+        "じゅっぷん",
+        "10 minutes"
+      ],
+      [
+        "四時半",
+        "よじはん",
+        "4:30"
+      ],
+      [
+        "午前六時四十五分",
+        "ごぜん ろくじ よんじゅうごふん",
+        "6:45 a.m."
+      ],
+      [
+        "午後七時二十一分",
+        "ごご しちじ にじゅういっぷん",
+        "7:21 p.m."
+      ],
+      [
+        "八時八分",
+        "はちじ はっぷん",
+        "8:08"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "13",
+      "36"
+    ],
+    "title": "Calendar dates",
+    "tip": "Write dates in year, month, day order. 2023年11月4日 means 4 November 2023. The 14th and 24th end in よっか.",
+    "rows": [
+      [
+        "1日",
+        "ついたち",
+        "Day 1"
+      ],
+      [
+        "2日",
+        "ふつか",
+        "Day 2"
+      ],
+      [
+        "3日",
+        "みっか",
+        "Day 3"
+      ],
+      [
+        "4日",
+        "よっか",
+        "Day 4"
+      ],
+      [
+        "5日",
+        "いつか",
+        "Day 5"
+      ],
+      [
+        "6日",
+        "むいか",
+        "Day 6"
+      ],
+      [
+        "7日",
+        "なのか",
+        "Day 7"
+      ],
+      [
+        "8日",
+        "ようか",
+        "Day 8"
+      ],
+      [
+        "9日",
+        "ここのか",
+        "Day 9"
+      ],
+      [
+        "10日",
+        "とおか",
+        "Day 10"
+      ],
+      [
+        "11日",
+        "じゅういちにち",
+        "Day 11"
+      ],
+      [
+        "12日",
+        "じゅうににち",
+        "Day 12"
+      ],
+      [
+        "13日",
+        "じゅうさんにち",
+        "Day 13"
+      ],
+      [
+        "14日",
+        "じゅうよっか",
+        "Day 14"
+      ],
+      [
+        "15日",
+        "じゅうごにち",
+        "Day 15"
+      ],
+      [
+        "16日",
+        "じゅうろくにち",
+        "Day 16"
+      ],
+      [
+        "17日",
+        "じゅうしちにち",
+        "Day 17"
+      ],
+      [
+        "18日",
+        "じゅうはちにち",
+        "Day 18"
+      ],
+      [
+        "19日",
+        "じゅうくにち",
+        "Day 19"
+      ],
+      [
+        "20日",
+        "はつか",
+        "Day 20"
+      ],
+      [
+        "21日",
+        "にじゅういちにち",
+        "Day 21"
+      ],
+      [
+        "22日",
+        "にじゅうににち",
+        "Day 22"
+      ],
+      [
+        "23日",
+        "にじゅうさんにち",
+        "Day 23"
+      ],
+      [
+        "24日",
+        "にじゅうよっか",
+        "Day 24"
+      ],
+      [
+        "25日",
+        "にじゅうごにち",
+        "Day 25"
+      ],
+      [
+        "26日",
+        "にじゅうろくにち",
+        "Day 26"
+      ],
+      [
+        "27日",
+        "にじゅうしちにち",
+        "Day 27"
+      ],
+      [
+        "28日",
+        "にじゅうはちにち",
+        "Day 28"
+      ],
+      [
+        "29日",
+        "にじゅうくにち",
+        "Day 29"
+      ],
+      [
+        "30日",
+        "さんじゅうにち",
+        "Day 30"
+      ],
+      [
+        "31日",
+        "さんじゅういちにち",
+        "Day 31"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "25"
+    ],
+    "title": "Routines & time words",
+    "tip": "",
+    "rows": [
+      [
+        "起きます",
+        "おきます",
+        "Wake up"
+      ],
+      [
+        "寝ます",
+        "ねます",
+        "Go to bed"
+      ],
+      [
+        "働きます",
+        "はたらきます",
+        "Work"
+      ],
+      [
+        "休みます",
+        "やすみます",
+        "Take a break"
+      ],
+      [
+        "勉強します",
+        "べんきょうします",
+        "Study"
+      ],
+      [
+        "終わります",
+        "おわります",
+        "Finish"
+      ],
+      [
+        "デパート",
+        "Department store"
+      ],
+      [
+        "銀行",
+        "ぎんこう",
+        "Bank"
+      ],
+      [
+        "郵便局",
+        "ゆうびんきょく",
+        "Post office"
+      ],
+      [
+        "図書館",
+        "としょかん",
+        "Library"
+      ],
+      [
+        "美術館",
+        "びじゅつかん",
+        "Art museum"
+      ],
+      [
+        "今",
+        "いま",
+        "Now"
+      ],
+      [
+        "午前・午後",
+        "ごぜん・ごご",
+        "a.m. · p.m."
+      ],
+      [
+        "半",
+        "はん",
+        "Half past"
+      ],
+      [
+        "朝",
+        "あさ",
+        "Morning"
+      ],
+      [
+        "昼",
+        "ひる",
+        "Daytime or noon"
+      ],
+      [
+        "晩・夜",
+        "ばん・よる",
+        "Evening · night"
+      ],
+      [
+        "一昨日",
+        "おととい",
+        "Day before yesterday"
+      ],
+      [
+        "昨日",
+        "きのう",
+        "Yesterday"
+      ],
+      [
+        "今日",
+        "きょう",
+        "Today"
+      ],
+      [
+        "明日",
+        "あした",
+        "Tomorrow"
+      ],
+      [
+        "明後日",
+        "あさって",
+        "Day after tomorrow"
+      ],
+      [
+        "今朝",
+        "けさ",
+        "This morning"
+      ],
+      [
+        "今晩",
+        "こんばん",
+        "This evening"
+      ],
+      [
+        "休み",
+        "やすみ",
+        "Day off"
+      ],
+      [
+        "昼休み",
+        "ひるやすみ",
+        "Lunch break"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "26"
+    ],
+    "title": "Schedules & appointments",
+    "tip": "",
+    "rows": [
+      [
+        "試験",
+        "しけん",
+        "Exam"
+      ],
+      [
+        "会議",
+        "かいぎ",
+        "Meeting"
+      ],
+      [
+        "映画",
+        "えいが",
+        "Film"
+      ],
+      [
+        "毎朝",
+        "まいあさ",
+        "Every morning"
+      ],
+      [
+        "毎晩",
+        "まいばん",
+        "Every evening"
+      ],
+      [
+        "毎日",
+        "まいにち",
+        "Every day"
+      ],
+      [
+        "何曜日",
+        "なんようび",
+        "Which weekday?"
+      ],
+      [
+        "～から・～まで",
+        "From · until"
+      ],
+      [
+        "～と～",
+        "And, joining two nouns"
+      ],
+      [
+        "大変ですね。",
+        "たいへんですね",
+        "That sounds tough."
+      ],
+      [
+        "番号",
+        "ばんごう",
+        "Number"
+      ],
+      [
+        "何番",
+        "なんばん",
+        "Which number?"
+      ],
+      [
+        "そちら",
+        "Your side or location"
+      ],
+      [
+        "ニューヨーク・北京",
+        "ニューヨーク・ペキン",
+        "New York · Beijing"
+      ],
+      [
+        "ロサンゼルス・ロンドン",
+        "Los Angeles · London"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "27"
+    ],
+    "title": "Telling time & changing verb tense",
+    "tip": "Use ます or ません for polite nonpast forms. For the past, use ました or ませんでした.",
+    "rows": [
+      [
+        "今、何時ですか。",
+        "いま なんじですか",
+        "What time is it now?"
+      ],
+      [
+        "今、三時三十分です。",
+        "It’s 3:30 now."
+      ],
+      [
+        "日本は今何時ですか。",
+        "What time is it in Japan?"
+      ],
+      [
+        "勉強します。",
+        "べんきょうします",
+        "I study or will study."
+      ],
+      [
+        "勉強しません。",
+        "I don’t study or won’t study."
+      ],
+      [
+        "勉強しました。",
+        "I studied."
+      ],
+      [
+        "勉強しませんでした。",
+        "I didn’t study."
+      ],
+      [
+        "働きます・働きません",
+        "Work · don’t work"
+      ],
+      [
+        "働きました・働きませんでした",
+        "Worked · didn’t work"
+      ],
+      [
+        "行きます・行きません",
+        "Go · don’t go"
+      ],
+      [
+        "行きました・行きませんでした",
+        "Went · didn’t go"
+      ],
+      [
+        "聞きます・聞きました",
+        "ききます・ききました",
+        "Listen · listened"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "28"
+    ],
+    "title": "From, until & specific times",
+    "tip": "から and まで can be used separately for starting and ending points. に marks a specific time.",
+    "rows": [
+      [
+        "昨日、勉強しましたか。",
+        "Did you study yesterday?"
+      ],
+      [
+        "はい、勉強しました。",
+        "Yes, I did."
+      ],
+      [
+        "いいえ、勉強しませんでした。",
+        "No, I didn’t."
+      ],
+      [
+        "今日、働きますか。",
+        "Will you work today?"
+      ],
+      [
+        "何時から何時までですか。",
+        "なんじから なんじまでですか",
+        "From what time until what time?"
+      ],
+      [
+        "十時から三時までです。",
+        "From ten to three."
+      ],
+      [
+        "昨日の晩、九時から十二時まで勉強しました。",
+        "I studied from nine to twelve last night."
+      ],
+      [
+        "七時に起きます。",
+        "I get up at seven."
+      ],
+      [
+        "この電車はデリーからムンバイまで行きます。",
+        "This train travels from Delhi to Mumbai."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "34"
+    ],
+    "title": "Transport & destinations",
+    "tip": "",
+    "rows": [
+      [
+        "行きます",
+        "いきます",
+        "Go"
+      ],
+      [
+        "来ます",
+        "きます",
+        "Come"
+      ],
+      [
+        "帰ります",
+        "かえります",
+        "Return home"
+      ],
+      [
+        "学校",
+        "がっこう",
+        "School"
+      ],
+      [
+        "スーパー",
+        "Supermarket"
+      ],
+      [
+        "駅",
+        "えき",
+        "Station"
+      ],
+      [
+        "飛行機",
+        "ひこうき",
+        "Airplane"
+      ],
+      [
+        "船",
+        "ふね",
+        "Ship"
+      ],
+      [
+        "電車",
+        "でんしゃ",
+        "Train"
+      ],
+      [
+        "地下鉄",
+        "ちかてつ",
+        "Subway"
+      ],
+      [
+        "新幹線",
+        "しんかんせん",
+        "Bullet train"
+      ],
+      [
+        "バス",
+        "Bus"
+      ],
+      [
+        "タクシー",
+        "Taxi"
+      ],
+      [
+        "自転車",
+        "じてんしゃ",
+        "Bicycle"
+      ],
+      [
+        "歩いて",
+        "あるいて",
+        "On foot"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "34"
+    ],
+    "title": "Companions & travel dates",
+    "tip": "",
+    "rows": [
+      [
+        "人",
+        "ひと",
+        "Person"
+      ],
+      [
+        "友達",
+        "ともだち",
+        "Friend"
+      ],
+      [
+        "彼",
+        "かれ",
+        "He or boyfriend"
+      ],
+      [
+        "彼女",
+        "かのじょ",
+        "She or girlfriend"
+      ],
+      [
+        "家族",
+        "かぞく",
+        "Family"
+      ],
+      [
+        "一人で",
+        "ひとりで",
+        "Alone"
+      ],
+      [
+        "先週・今週・来週",
+        "せんしゅう・こんしゅう・らいしゅう",
+        "Last week · this week · next week"
+      ],
+      [
+        "先月・今月・来月",
+        "せんげつ・こんげつ・らいげつ",
+        "Last month · this month · next month"
+      ],
+      [
+        "去年・今年・来年",
+        "きょねん・ことし・らいねん",
+        "Last year · this year · next year"
+      ],
+      [
+        "何年・何月",
+        "なんねん・なんがつ",
+        "Which year · which month?"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "35"
+    ],
+    "title": "At the station",
+    "tip": "",
+    "rows": [
+      [
+        "一日・二日・三日",
+        "ついたち・ふつか・みっか",
+        "First · second · third of the month"
+      ],
+      [
+        "十四日・二十日・二十四日",
+        "じゅうよっか・はつか・にじゅうよっか",
+        "14th · 20th · 24th"
+      ],
+      [
+        "何日",
+        "なんにち",
+        "What date or how many days?"
+      ],
+      [
+        "いつ",
+        "When?"
+      ],
+      [
+        "誕生日",
+        "たんじょうび",
+        "Birthday"
+      ],
+      [
+        "そうですね。",
+        "That’s right."
+      ],
+      [
+        "どういたしまして。",
+        "You’re welcome."
+      ],
+      [
+        "～番線",
+        "ばんせん",
+        "Track or platform number"
+      ],
+      [
+        "次の",
+        "つぎの",
+        "Next"
+      ],
+      [
+        "普通",
+        "ふつう",
+        "Local train"
+      ],
+      [
+        "急行",
+        "きゅうこう",
+        "Express train"
+      ],
+      [
+        "特急",
+        "とっきゅう",
+        "Limited express"
+      ],
+      [
+        "甲子園",
+        "こうしえん",
+        "Kōshien"
+      ],
+      [
+        "大阪城",
+        "おおさかじょう",
+        "Osaka Castle"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "37"
+    ],
+    "title": "Destinations & negative answers",
+    "tip": "The direction particle へ is pronounced e. Pair a question word with も and a negative verb for nowhere, nothing or nobody.",
+    "rows": [
+      [
+        "会社へ行きます。",
+        "かいしゃへ いきます",
+        "I’m going to the office."
+      ],
+      [
+        "昨日、うちへ帰りました。",
+        "I returned home yesterday."
+      ],
+      [
+        "日本へ来ました。",
+        "I came to Japan."
+      ],
+      [
+        "どこへ行きますか。",
+        "Where are you going?"
+      ],
+      [
+        "どこへも行きません。",
+        "I’m not going anywhere."
+      ],
+      [
+        "昨日、どこへ行きましたか。",
+        "Where did you go yesterday?"
+      ],
+      [
+        "どこへも行きませんでした。",
+        "I didn’t go anywhere."
+      ],
+      [
+        "何も食べません。",
+        "I won’t eat anything."
+      ],
+      [
+        "誰も来ませんでした。",
+        "Nobody came."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "38"
+    ],
+    "title": "How and with whom",
+    "tip": "Use で after a vehicle and と after a companion. 歩いて already means on foot.",
+    "rows": [
+      [
+        "車で帰ります。",
+        "くるまで かえります",
+        "I’ll go home by car."
+      ],
+      [
+        "何で日本へ来ましたか。",
+        "なんで にほんへ きましたか",
+        "How did you come to Japan?"
+      ],
+      [
+        "飛行機で来ました。",
+        "I came by plane."
+      ],
+      [
+        "新幹線で大阪へ行きます。",
+        "I’m going to Osaka by bullet train."
+      ],
+      [
+        "自転車で図書館へ行きます。",
+        "I’m going to the library by bicycle."
+      ],
+      [
+        "歩いて行きます。",
+        "I’m going on foot."
+      ],
+      [
+        "家族と日本へ来ました。",
+        "I came to Japan with my family."
+      ],
+      [
+        "犬とスーパーへ行きました。",
+        "I went to the supermarket with my dog."
+      ],
+      [
+        "誰と銀行へ行きますか。",
+        "Who are you going to the bank with?"
+      ],
+      [
+        "友達と行きます。",
+        "I’m going with a friend."
+      ],
+      [
+        "一人で行きます。",
+        "I’m going alone."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "39"
+    ],
+    "title": "Everyday verbs",
+    "tip": "",
+    "rows": [
+      [
+        "食べます",
+        "たべます",
+        "Eat"
+      ],
+      [
+        "飲みます",
+        "のみます",
+        "Drink"
+      ],
+      [
+        "吸います",
+        "すいます",
+        "Inhale or smoke"
+      ],
+      [
+        "見ます",
+        "みます",
+        "See or watch"
+      ],
+      [
+        "聞きます",
+        "ききます",
+        "Hear or listen"
+      ],
+      [
+        "読みます",
+        "よみます",
+        "Read"
+      ],
+      [
+        "書きます",
+        "かきます",
+        "Write"
+      ],
+      [
+        "買います",
+        "かいます",
+        "Buy"
+      ],
+      [
+        "写真を撮ります",
+        "しゃしんを とります",
+        "Take a photograph"
+      ],
+      [
+        "します",
+        "Do or play"
+      ],
+      [
+        "友達に会います",
+        "ともだちに あいます",
+        "Meet a friend"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "39"
+    ],
+    "title": "Food & drink",
+    "tip": "",
+    "rows": [
+      [
+        "ご飯",
+        "ごはん",
+        "Cooked rice or a meal"
+      ],
+      [
+        "朝ご飯",
+        "あさごはん",
+        "Breakfast"
+      ],
+      [
+        "昼ご飯",
+        "ひるごはん",
+        "Lunch"
+      ],
+      [
+        "晩ご飯",
+        "ばんごはん",
+        "Dinner"
+      ],
+      [
+        "パン",
+        "Bread"
+      ],
+      [
+        "卵",
+        "たまご",
+        "Egg"
+      ],
+      [
+        "肉",
+        "にく",
+        "Meat"
+      ],
+      [
+        "魚",
+        "さかな",
+        "Fish"
+      ],
+      [
+        "野菜",
+        "やさい",
+        "Vegetables"
+      ],
+      [
+        "果物",
+        "くだもの",
+        "Fruit"
+      ],
+      [
+        "水",
+        "みず",
+        "Water"
+      ],
+      [
+        "お茶",
+        "おちゃ",
+        "Green tea"
+      ],
+      [
+        "紅茶",
+        "こうちゃ",
+        "Black tea"
+      ],
+      [
+        "牛乳・ミルク",
+        "ぎゅうにゅう・ミルク",
+        "Milk"
+      ],
+      [
+        "ジュース",
+        "Juice"
+      ],
+      [
+        "ビール",
+        "Beer"
+      ],
+      [
+        "お酒",
+        "おさけ",
+        "Alcohol or sake"
+      ],
+      [
+        "たばこ",
+        "Cigarette"
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "40"
+    ],
+    "title": "Activities & frequency",
+    "tip": "",
+    "rows": [
+      [
+        "手紙",
+        "てがみ",
+        "Letter"
+      ],
+      [
+        "レポート",
+        "Report"
+      ],
+      [
+        "写真",
+        "しゃしん",
+        "Photograph"
+      ],
+      [
+        "ビデオ",
+        "Video"
+      ],
+      [
+        "店",
+        "みせ",
+        "Shop"
+      ],
+      [
+        "庭",
+        "にわ",
+        "Garden"
+      ],
+      [
+        "宿題",
+        "しゅくだい",
+        "Homework"
+      ],
+      [
+        "テニス",
+        "Tennis"
+      ],
+      [
+        "サッカー",
+        "Football"
+      ],
+      [
+        "お花見",
+        "おはなみ",
+        "Cherry blossom viewing"
+      ],
+      [
+        "何",
+        "なに",
+        "What"
+      ],
+      [
+        "一緒に",
+        "いっしょに",
+        "Together"
+      ],
+      [
+        "ちょっと",
+        "A little, a moment"
+      ],
+      [
+        "いつも",
+        "Always"
+      ],
+      [
+        "時々",
+        "ときどき",
+        "Sometimes"
+      ],
+      [
+        "それから",
+        "After that"
+      ],
+      [
+        "ええ",
+        "Yes"
+      ],
+      [
+        "いいですね。",
+        "That sounds good."
+      ],
+      [
+        "分かりました。",
+        "わかりました",
+        "Understood."
+      ],
+      [
+        "何ですか。",
+        "なんですか",
+        "What is it?"
+      ],
+      [
+        "じゃ、また明日。",
+        "See you tomorrow."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "41"
+    ],
+    "title": "Direct objects & する",
+    "tip": "Place を (pronounced o) after the object. Many activity nouns combine with をします.",
+    "rows": [
+      [
+        "水を飲みます。",
+        "みずを のみます",
+        "I drink water."
+      ],
+      [
+        "りんごを食べます。",
+        "I eat an apple."
+      ],
+      [
+        "昨日、新聞を読みましたか。",
+        "Did you read the newspaper yesterday?"
+      ],
+      [
+        "私は宿題をします。",
+        "I do homework."
+      ],
+      [
+        "電話をします。",
+        "I make a phone call."
+      ],
+      [
+        "サッカーをします。",
+        "I play football."
+      ],
+      [
+        "テニスをします。",
+        "I play tennis."
+      ],
+      [
+        "会議をします。",
+        "I hold a meeting."
+      ],
+      [
+        "何をしますか。",
+        "なにを しますか",
+        "What will you do?"
+      ],
+      [
+        "日曜日、何をしましたか。",
+        "What did you do on Sunday?"
+      ],
+      [
+        "映画を見ました。",
+        "I watched a film."
+      ]
+    ]
+  },
+  {
+    "pages": [
+      "42"
+    ],
+    "title": "何, places & invitations",
+    "tip": "Read 何 as なん before で or の and なに before を. Use で for the place of an action. A verb ending in ませんか can be a polite invitation.",
+    "rows": [
+      [
+        "何で行きますか。",
+        "なんで いきますか",
+        "How will you go?"
+      ],
+      [
+        "これは何の本ですか。",
+        "これは なんの ほんですか",
+        "What is this book about?"
+      ],
+      [
+        "明日、何をしますか。",
+        "あした なにを しますか",
+        "What will you do tomorrow?"
+      ],
+      [
+        "学生は教室で勉強します。",
+        "Students study in the classroom."
+      ],
+      [
+        "部屋でご飯を食べます。",
+        "I eat in my room."
+      ],
+      [
+        "デパートで牛乳を買います。",
+        "I buy milk at the department store."
+      ],
+      [
+        "図書館で本を読みます。",
+        "I read books at the library."
+      ],
+      [
+        "一緒にコーヒーを飲みませんか。",
+        "Would you like to have coffee together?"
+      ],
+      [
+        "一緒に映画を見ませんか。",
+        "Would you like to watch a film together?"
+      ],
+      [
+        "ええ、いいですね。",
+        "Yes, that sounds good."
+      ],
+      [
+        "行きましょう。",
+        "Let’s go."
+      ]
+    ]
+  }
+]

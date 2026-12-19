@@ -1,0 +1,19 @@
+{
+  "id": "0-1",
+  "title": "Greetings & expressions",
+  "icon": "礼",
+  "body": "Use おはようございます in the morning and こんばんは in the evening. Use こんにちは during the day. Practise opening and closing a conversation.",
+  "example": "ありがとうございます • Thank you.",
+  "q": "Greet someone at 8 a.m.",
+  "right": "おはようございます",
+  "answers": [
+    "おはようございます",
+    "こんばんは",
+    "さようなら"
+  ],
+  "pages": [
+    "4",
+    "5"
+  ],
+  "hint": "ありがとうございます • Thank you. — Use おはようございます in the morning and こんばんは in the evening"
+}

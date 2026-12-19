@@ -1,0 +1,30 @@
+<div class="notes-head">
+  <h3>{{review?'Review notes':'Study notes'}}</h3>
+  <button (click)="readings=!readings" [attr.aria-pressed]="readings">{{readings?'Hide':'Show'}} readings</button>
+</div>
+@for(s of sections;track s.title;let first=$first){
+  <details [open]="first || review || !!s.kana">
+    <summary>{{s.title}}</summary>
+    <div class="text">
+      @if(s.tip){<p>{{s.tip}}</p>}
+      @if(s.kana){
+        <div class="kana">
+          @for(k of s.kana; track $index){
+            @if(k.sound==='-'){<span></span>}@else{
+              <div><span lang="ja">{{k.symbol}}</span>@if(readings){<span>{{k.sound}}</span>}</div>
+            }
+          }
+        </div>
+      }
+      @for(row of s.rows; track $index){
+        <div class="pair">
+          <div><span lang="ja">{{row[0]}}</span>
+            @if(readings && row.length===3){<span class="reading">{{row[1]}}</span>}
+          </div>
+          <div>{{row[row.length-1]}}</div>
+        </div>
+      }
+      <footer>Source · PDF {{s.pages.length===1?'page':'pages'}} {{s.pages.join(', ')}}</footer>
+    </div>
+  </details>
+}

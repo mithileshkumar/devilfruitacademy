@@ -1,0 +1,23 @@
+{
+  "id": "0-0",
+  "title": "Hiragana",
+  "icon": "あ",
+  "body": "Read the five vowels あ い う え お as a, i, u, e, o. Add a k sound to get か き く け こ. Trace each row, then cover the readings and say them aloud.",
+  "example": "あお • blue",
+  "q": "Which reads “ka”?",
+  "right": "か",
+  "answers": [
+    "か",
+    "こ",
+    "あ"
+  ],
+  "pages": [
+    "2",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33"
+  ],
+  "hint": "あお • blue — Read the five vowels あ い う え お as a, i, u, e, o"
+}

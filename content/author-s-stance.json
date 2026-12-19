@@ -1,0 +1,16 @@
+{
+  "id": "4-4",
+  "title": "Author’s stance",
+  "icon": "筆",
+  "body": "Identify the rejected assumption before とは限らない and the criterion after むしろ.",
+  "example": "情報が多ければ判断が正確になるとは限らない。むしろ、何を捨てるかが問われる。",
+  "q": "What skill does the author value?",
+  "right": "Filtering information",
+  "answers": [
+    "Filtering information",
+    "Collecting everything",
+    "Avoiding decisions"
+  ],
+  "pages": [],
+  "hint": "情報が多ければ判断が正確になるとは限らない。むしろ、何を捨てるかが問われる。 — Identify the rejected assumption before とは限らない and the criterion after むしろ"
+}

@@ -1,0 +1,36 @@
+// Generated from content/order.json by catalog.mjs
+import lesson1 from "./content/hiragana.json"
+import lesson2 from "./content/greetings-expressions.json"
+import lesson3 from "./content/numbers-counting.json"
+import lesson4 from "./content/family-nationalities.json"
+import lesson5 from "./content/self-introductions.json"
+import lesson6 from "./content/objects-ownership.json"
+import lesson7 from "./content/places-directions.json"
+import lesson8 from "./content/dates-time.json"
+import lesson9 from "./content/travel-movement.json"
+import lesson10 from "./content/daily-actions.json"
+import lesson11 from "./content/verb-connections.json"
+import lesson12 from "./content/permission.json"
+import lesson13 from "./content/experience.json"
+import lesson14 from "./content/plans.json"
+import lesson15 from "./content/reading-a-notice.json"
+import lesson16 from "./content/changes-in-ability.json"
+import lesson17 from "./content/making-a-habit.json"
+import lesson18 from "./content/giving-reasons.json"
+import lesson19 from "./content/reported-information.json"
+import lesson20 from "./content/reading-a-message.json"
+import lesson21 from "./content/partial-negation.json"
+import lesson22 from "./content/parallel-change.json"
+import lesson23 from "./content/unavoidable-action.json"
+import lesson24 from "./content/formal-vocabulary.json"
+import lesson25 from "./content/reading-an-argument.json"
+import lesson26 from "./content/formal-conditions.json"
+import lesson27 from "./content/concession-resolve.json"
+import lesson28 from "./content/fine-distinctions.json"
+import lesson29 from "./content/evaluating-evidence.json"
+import lesson30 from "./content/author-s-stance.json"
+export const courses=[[lesson1,lesson2,lesson3,lesson4,lesson5,lesson6,lesson7,lesson8,lesson9,lesson10],
+[lesson11,lesson12,lesson13,lesson14,lesson15],
+[lesson16,lesson17,lesson18,lesson19,lesson20],
+[lesson21,lesson22,lesson23,lesson24,lesson25],
+[lesson26,lesson27,lesson28,lesson29,lesson30]]

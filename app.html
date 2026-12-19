@@ -1,0 +1,223 @@
+<div class="site" [class.dark]="dark" [class.still]="!motion">
+  <header>
+    <div class="wrap bar">
+      <button class="brand" (click)="go(0)">
+        <span>Devil Fruit Academy</span>
+      </button>
+      <nav>
+        @for (n of nav; track n; let i = $index) {
+          <button [class.active]="page === i" (click)="go(i)">{{ n }}</button>
+        }
+      </nav>
+      <div class="tools">
+        <button aria-label="Switch theme" (click)="dark = !dark; save()">
+          <svg viewBox="0 0 24 24">
+            @if (!dark) {
+              <path d="M21 14A9 9 0 0 1 10 3 9 9 0 1 0 21 14Z" />
+            } @else {
+              <circle cx="12" cy="12" r="5" />
+              <path
+                d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"
+              />
+            }
+          </svg>
+        </button>
+        <button aria-label="Settings" (click)="go(4)">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="3.3" />
+            <path
+              d="M10 2h4l.7 2.3 2.3 1.3 2.4-.5 2 3.5-1.7 1.9v3l1.7 1.9-2 3.5-2.4-.5-2.3 1.3L14 22h-4l-.7-2.3L7 18.4l-2.4.5-2-3.5 1.7-1.9v-3L2.6 8.6l2-3.5 2.4.5 2.3-1.3Z"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    @if (!saved) {
+      <p role="alert">Storage unavailable. Changes may be lost on refresh.</p>
+    }
+    @if (page === 0 && lesson < 0) {
+      <section class="hero">
+        <div class="intro">
+          <small><i></i> JLPT N{{ 5 - level }} · {{ levels[level] }}</small>
+          <h1>Learn Japanese<br /><em>Step by step</em></h1>
+          <div class="progress">
+            {{ count }} of {{ list.length }} lessons completed
+            <b>{{ percent }}%</b>
+          </div>
+          <div class="track"><div [style.width.%]="percent"></div></div>
+          <button class="primary" (click)="go(0, next < 0 ? 0 : next)">
+            {{
+              next < 0
+                ? "Review lessons"
+                : count
+                  ? "Continue learning"
+                  : "Start learning"
+            }}
+            <span>→</span>
+          </button>
+        </div>
+        <div class="classroom" role="img" aria-label="A fox teaches hiragana to a rabbit and a tanuki">
+          <div class="sun"></div>
+          <svg class="wisps" viewBox="0 0 600 400" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M329 70h72q12 0 12 6t-12 6h-40q-8 0-8 5t8 5h82M313 82h25M370 58h64"/>
+              <path d="M524 111h61M548 122h42M98 86h38m-63 9h47"/>
+            </g>
+          </svg>
+          <span class="letter one" lang="ja">あ</span>
+          <span class="letter two" lang="ja">い</span>
+          <span class="letter three" lang="ja">う</span>
+          <img class="fox" src="fox.webp" alt=""/>
+          <img class="tanuki" src="tanuki.webp" alt=""/>
+          <img class="rabbit" src="rabbit.webp" alt=""/>
+        </div>
+      </section>
+    }
+    @if (page < 3 && lesson < 0) {
+      <div class="levels">
+        @for (l of levels; track l; let i = $index) {
+          <button
+            [disabled]="!available.has(i)"
+            [class.chosen]="level === i"
+            [attr.aria-pressed]="level === i"
+            (click)="select(i)"
+          >
+            N{{ 5 - i }} <span>{{ available.has(i) ? l : 'Coming soon' }}</span>
+          </button>
+        }
+      </div>
+    }
+
+    @if (page === 1) {
+      <practice-tests [level]="level" [history]="history" (saved)="save()" />
+    } @else if (page === 0 && lesson < 0) {
+      <div class="heading">
+        <h2>N{{ 5 - level }} Lessons</h2>
+        <span>{{ level ? "Supplemental practice" : "Foundation course" }}</span>
+      </div>
+      <div class="rows">
+        @for (t of list; track t; let i = $index) {
+          <button class="row" (click)="go(0, i)">
+            <small>Lesson {{ i + 1 < 10 ? "0" : "" }}{{ i + 1 }}</small
+            ><span class="tile">{{ t.icon }}</span>
+            <strong>{{ t.title }}</strong><span
+              >{{
+                t.pages.length
+                  ? t.pages.length +
+                    " source page" +
+                    (t.pages.length > 1 ? "s" : "") +
+                    " · "
+                  : ""
+              }}Quick check</span
+            >
+            <span class="start">{{
+              has(i)
+                ? "✓ Review"
+                : next === i
+                  ? "Start lesson →"
+                  : "Open lesson →"
+            }}</span>
+          </button>
+        }
+      </div>
+    } @else {
+      <article>
+        <button class="back" (click)="go(0)">← Study path</button>
+        @if (page === 0) {
+          <small
+            >N{{ 5 - level }} · LESSON {{ lesson + 1 }} /
+            {{ list.length }}</small
+          >
+          <h2>{{ item.title }}</h2>
+          <p>{{ item.body }}</p>
+          <blockquote>{{ item.example }}</blockquote>
+          @if (item.pages.length) {
+            <study-notes [pages]="item.pages"/>
+          }
+          <h3>Quick check</h3>
+          <study-question [question]="item" (pick)="answer = $event" />
+          @if (answer === item.right) {
+            <button class="primary" (click)="finish()">
+              {{
+                count + (has(lesson) ? 0 : 1) === list.length
+                  ? "Finish & return"
+                  : "Save & continue"
+              }}
+              →
+            </button>
+          }
+          <h3>My notes</h3>
+          <textarea
+            placeholder="Write a reminder…"
+            [value]="notes[key(lesson)] || ''"
+            (input)="notes[key(lesson)] = $any($event.target).value; save()"
+          ></textarea>
+        } @else if (page === 2) {
+          <h2>N{{ 5 - level }} Notebook</h2>
+          <p>Open a lesson to review its material or edit your notes.</p>
+          @for (t of list; track t; let i = $index) {
+            <button class="option" (click)="go(0, i)">
+              <b>{{ t.title }}</b>
+              <div class="memo">{{ notes[key(i)] || "Add a note" }}</div>
+            </button>
+          }
+        } @else if (page === 3) {
+          <h2>Contact us</h2>
+          <p>
+            Write your feedback or report a lesson issue. Your email app will
+            open with a draft. Add the course organizer’s address before
+            sending.
+          </p>
+          <label
+            >Course organizer’s email (optional)<input
+              type="email"
+              #addr
+              (input)="email = addr.validity.valid ? addr.value : ''"
+          /></label>
+          <label
+            >Message<textarea
+              (input)="message = $any($event.target).value"
+            ></textarea>
+          </label>
+          <a class="primary" [href]="mail">Open email app ↗</a>
+        } @else {
+          <h2>Settings</h2>
+          <label class="option"
+            ><input
+              type="checkbox"
+              [checked]="dark"
+              (change)="dark = !dark; save()"
+            />
+            Dark mode</label
+          >
+          <label class="option"
+            ><input
+              type="checkbox"
+              [checked]="motion"
+              (change)="motion = !motion; save()"
+            />
+            Animations</label
+          >
+          <h3>Local storage</h3>
+          <p>
+            Progress, test scores, personal notes and preferences are saved only
+            in this browser.
+          </p>
+          @if (confirm) {
+            <p>
+              Delete all Devil Fruit Academy data for all five levels? This cannot be undone.
+            </p>
+            <button class="primary" (click)="clear()">Delete all data</button>
+            <button (click)="confirm = false">Cancel</button>
+          } @else {
+            <button class="option" (click)="confirm = true">
+              Clear saved data
+            </button>
+          }
+        }
+      </article>
+    }
+  </main>
+</div>

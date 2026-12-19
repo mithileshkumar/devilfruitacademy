@@ -1,0 +1,16 @@
+{
+  "id": "1-0",
+  "title": "Verb connections",
+  "icon": "て",
+  "body": "Join actions in sequence with the て form. Change む to んで and regular く to いて.",
+  "example": "本を読んで、寝ます。• I read a book and go to bed.",
+  "q": "書く becomes…",
+  "right": "書いて",
+  "answers": [
+    "書いて",
+    "書って",
+    "書んで"
+  ],
+  "pages": [],
+  "hint": "本を読んで、寝ます。• I read a book and go to bed. — Join actions in sequence with the て form"
+}

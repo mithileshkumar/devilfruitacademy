@@ -1,0 +1,16 @@
+{
+  "id": "3-3",
+  "title": "Formal vocabulary",
+  "icon": "延",
+  "body": "延期 moves an event later. 中止 calls it off. 延長 increases its duration.",
+  "example": "締め切りを一週間延長した。",
+  "q": "What changed?",
+  "right": "More time was allowed",
+  "answers": [
+    "More time was allowed",
+    "The task was cancelled",
+    "The deadline moved earlier"
+  ],
+  "pages": [],
+  "hint": "締め切りを一週間延長した。 — 延期 moves an event later"
+}

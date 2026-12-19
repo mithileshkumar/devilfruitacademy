@@ -1,0 +1,16 @@
+{
+  "id": "1-4",
+  "title": "Reading a notice",
+  "icon": "休",
+  "body": "Look for date ranges. まで includes the endpoint in this closure notice.",
+  "example": "月曜から水曜まで休みです。木曜に再開します。",
+  "q": "When does it reopen?",
+  "right": "Thursday",
+  "answers": [
+    "Thursday",
+    "Wednesday",
+    "Monday"
+  ],
+  "pages": [],
+  "hint": "月曜から水曜まで休みです。木曜に再開します。 — Look for date ranges"
+}
