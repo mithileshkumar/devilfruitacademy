@@ -19,4 +19,4 @@ Use Node 24.15+ and run `npm ci` then `npm run build`. Preview with `python3 -m 
 Contact shows the mentor email address and opens an email draft when it is clicked. 
 Only N5 is enabled. Add the zero-based level index to available in main.ts when releasing another course. The other levels retain their saved data.
 
-Study notes live in content/study-notes.json. Each section maps to original PDF page IDs. Rows contain Japanese, an optional reading, and the meaning. Repeated worksheets are grouped. No source scans are required.
+Study notes live in content/study-notes.json. Each section maps to original PDF page IDs. Rows contain Japanese, an optional reading, and the meaning. Repeated worksheets are grouped. No source scans are required. Lessons show kana readings and romaji so the Japanese is easier to pronounce.

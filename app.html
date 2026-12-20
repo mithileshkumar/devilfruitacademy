@@ -121,16 +121,7 @@
           >
             <small>Lesson {{ i + 1 < 10 ? "0" : "" }}{{ i + 1 }}</small
             ><span class="tile">{{ t.icon }}</span>
-            <strong>{{ t.title }}</strong><span
-              >{{
-                t.pages.length
-                  ? t.pages.length +
-                    " source page" +
-                    (t.pages.length > 1 ? "s" : "") +
-                    " · "
-                  : ""
-              }}Quick check</span
-            >
+            <strong>{{ t.title }}</strong><span>Quick check</span>
             <span class="start">{{
               has(i)
                 ? "✓ Review"
@@ -154,20 +145,29 @@
       </article>
     } @else {
       <article>
-        <button class="back" (click)="go(0)">← Study path</button>
+        <button class="back" aria-label="Study path" (click)="go(0)">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15 5 8 12l7 7" />
+          </svg>
+        </button>
         @if (page === 0) {
           <small
             >N{{ 5 - level }} · LESSON {{ lesson + 1 }} /
             {{ list.length }}</small
           >
           <h2>{{ item.title }}</h2>
-          <p>{{ item.body }}</p>
-          <blockquote>{{ item.example }}</blockquote>
+          <p>{{ lessonText(item.body) }}</p>
+          <blockquote>
+            {{ item.example }}
+            @if (exampleSound) {
+              <span class="romaji">{{ exampleSound }}</span>
+            }
+          </blockquote>
           @if (item.pages.length) {
             <study-notes [pages]="item.pages"/>
           }
           <h3>Quick check</h3>
-          <study-question [question]="item" (pick)="answer = $event" />
+          <study-question [question]="item" [romaji]="true" (pick)="answer = $event" />
           @if (answer === item.right) {
             <button class="primary" (click)="finish()">
               {{

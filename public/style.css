@@ -130,13 +130,22 @@ nav button {
 .tools {
   gap: 23px;
 }
-.tools svg {
+.tools svg,
+.back svg {
   width: 23px;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.6;
   stroke-linejoin: round;
   stroke-linecap: round;
+}
+.back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
 }
 .hero {
   position: relative;
@@ -363,6 +372,19 @@ blockquote {
   background: var(--soft);
   border-left: 3px solid var(--orange);
   padding: 18px;
+}
+.romaji,
+small.romaji {
+  display: block;
+  margin-top: 6px;
+  color: var(--ink);
+  font: 700 16px DM, sans-serif;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+.option .romaji {
+  margin-top: 4px;
+  font-size: 15px;
 }
 h3 {
   margin: 24px 0 14px;

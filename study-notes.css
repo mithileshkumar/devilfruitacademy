@@ -11,9 +11,10 @@ details[open] summary{color:var(--accent)}
 p{margin:0 0 15px;font-size:16px}
 .pair{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:16px;line-height:1.55;border-top:1px solid var(--line);padding:12px 4px}
 [lang=ja]{font-size:19px;font-weight:500}
-.reading{display:block;font-size:15px;color:var(--accent);margin-top:4px}
+.reading{display:block;font-size:14px;color:var(--accent);margin-top:2px}
+.romaji{display:block;font-size:16px;font-weight:700;color:var(--ink);margin-top:4px;letter-spacing:.01em;text-transform:none}
+.kana .romaji{font-size:14px;margin-top:0}
 .kana{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;text-align:center}
 .kana div{display:grid;gap:4px;padding:8px 0;background:var(--soft);color:var(--accent);font-size:14px}
 .kana [lang=ja]{font-size:clamp(22px,6vw,32px);color:var(--ink)}
-footer{font-size:13px;margin-top:16px}
 @media(max-width:580px){.pair{grid-template-columns:1fr;gap:5px}.notes-head{flex-wrap:wrap;gap:0}.kana{gap:2px}}

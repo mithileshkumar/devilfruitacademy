@@ -4,6 +4,7 @@ import { bootstrapApplication } from "@angular/platform-browser";
 import { courses } from "./data";
 import { StudyQuestion } from "./question";
 import { Practice } from "./practice";
+import { exampleRomaji, withRomaji } from "./romaji";
 @Component({
   imports: [StudyNotes,StudyQuestion, Practice],
   selector: "academy-app",
@@ -216,6 +217,12 @@ class App {
       "?subject=" +
       encodeURIComponent("Devil Fruit Academy — a question or request for guidance")
     );
+  }
+  lessonText(text: string) {
+    return withRomaji(text);
+  }
+  get exampleSound() {
+    return exampleRomaji(this.item.example);
   }
 }
 bootstrapApplication(App);
