@@ -91,7 +91,6 @@ class App {
       this.readRoute();
       this.cdr.detectChanges();
     };
-    window.addEventListener("hashchange", syncView);
     window.addEventListener("popstate", syncView);
   }
   save() {
@@ -142,11 +141,14 @@ class App {
     return `/n${n}`;
   }
   sync() {
-    const next = "#" + this.path();
-    if (location.hash !== next) history.pushState(null, "", next);
+    const next = this.path();
+    if (location.pathname !== next) history.pushState(null, "", next);
   }
   readRoute() {
-    const parts = decodeURIComponent(location.hash.replace(/^#/, ""))
+    if (location.hash.startsWith("#/")) {
+      history.replaceState(null, "", location.hash.slice(1) + location.search);
+    }
+    const parts = decodeURIComponent(location.pathname)
       .split("/")
       .filter(Boolean);
     this.answer = "";
@@ -155,7 +157,7 @@ class App {
     if (!parts.length) {
       this.level = 0;
       this.page = 0;
-      history.replaceState(null, "", "#/n5");
+      history.replaceState(null, "", "/n5");
       window.scrollTo(0, 0);
       return;
     }
@@ -168,7 +170,7 @@ class App {
       if (!match) {
         this.level = 0;
         this.page = 0;
-        history.replaceState(null, "", "#/n5");
+        history.replaceState(null, "", "/n5");
         window.scrollTo(0, 0);
         return;
       }
@@ -179,7 +181,8 @@ class App {
       else if (rest === "lesson" && this.ready && parts[2]) {
         this.page = 0;
         this.lesson = this.list.findIndex((t) => t.id === parts[2]);
-        if (this.lesson < 0) history.replaceState(null, "", "#/n" + (5 - this.level));
+        if (this.lesson < 0)
+          history.replaceState(null, "", "/n" + (5 - this.level));
       } else this.page = 0;
     }
     window.scrollTo(0, 0);

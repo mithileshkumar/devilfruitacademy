@@ -49,6 +49,7 @@ jobs:
         run: |
           test -s dist/index.html
           test -s dist/style.css
+          test -s dist/staticwebapp.config.json
           ls -la dist/
 
       - name: Deploy to Azure
