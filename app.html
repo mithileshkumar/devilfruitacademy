@@ -43,25 +43,10 @@
     @if (!saved) {
       <p role="alert">Storage unavailable. Changes may be lost on refresh.</p>
     }
-    @if (page === 0 && lesson < 0 && ready) {
+    @if (page === 0 && lesson < 0) {
       <section class="hero">
         <div class="intro">
           <h1>Learn Japanese<br /><em>Step by step</em></h1>
-          <div class="progress">
-            {{ count }} of {{ list.length }} lessons completed
-            <b>{{ percent }}%</b>
-          </div>
-          <div class="track"><div [style.width.%]="percent"></div></div>
-          <button class="primary" (click)="go(0, next < 0 ? 0 : next)">
-            {{
-              next < 0
-                ? "Review lessons"
-                : count
-                  ? "Continue learning"
-                  : "Start learning"
-            }}
-            <span>→</span>
-          </button>
         </div>
         <div class="classroom" role="img" aria-label="A fox teaches hiragana to a rabbit and a tanuki">
           <span class="letter one" lang="ja">あ</span>
@@ -88,9 +73,19 @@
     }
 
     @if (!ready && page < 3 && lesson < 0) {
-      <article class="soon">
-        <small>N{{ 5 - level }} · {{ levels[level] }}</small>
-        <h2>Coming soon</h2>
+      @if (page) {
+        <div class="heading">
+          <h2>
+            {{
+              page === 1
+                ? "N" + (5 - level) + " Tests"
+                : "N" + (5 - level) + " Notebook"
+            }}
+          </h2>
+        </div>
+      }
+      <div class="soon">
+        <h3>Coming soon</h3>
         <p>
           {{
             page === 1
@@ -101,18 +96,29 @@
           }}
           N5 is open now, and this level will appear here when it is released.
         </p>
-        <button class="primary" (click)="select(0)">Study N5 →</button>
-      </article>
+      </div>
     } @else if (page === 1) {
       <practice-tests [level]="level" [history]="history" (saved)="save()" />
     } @else if (page === 0 && lesson < 0) {
-      <div class="heading">
-        <h2>N{{ 5 - level }} Lessons</h2>
-        <span>{{ level ? "Supplemental practice" : "Foundation course" }}</span>
+      <div
+        class="meter"
+        role="progressbar"
+        [attr.aria-valuenow]="percent"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        [attr.aria-label]="'N' + (5 - level) + ' lesson progress'"
+      >
+        <div class="meter-bar"><div [style.width.%]="percent"></div></div>
+        <b>{{ percent }}%</b>
       </div>
       <div class="rows">
         @for (t of list; track t; let i = $index) {
-          <button class="row" (click)="go(0, i)">
+          <button
+            class="row"
+            [class.done]="has(i)"
+            [class.now]="next === i"
+            (click)="go(0, i)"
+          >
             <small>Lesson {{ i + 1 < 10 ? "0" : "" }}{{ i + 1 }}</small
             ><span class="tile">{{ t.icon }}</span>
             <strong>{{ t.title }}</strong><span
@@ -190,22 +196,16 @@
         } @else if (page === 3) {
           <h2>Contact us</h2>
           <p>
-            Write your feedback or report a lesson issue. Your email app will
-            open with a draft. Add the course organizer’s address before
-            sending.
+            This website is here to help you learn Japanese at your own pace,
+            and we hope it gives you a clear path forward.
           </p>
-          <label
-            >Course organizer’s email (optional)<input
-              type="email"
-              #addr
-              (input)="email = addr.validity.valid ? addr.value : ''"
-          /></label>
-          <label
-            >Message<textarea
-              (input)="message = $any($event.target).value"
-            ></textarea>
-          </label>
-          <a class="primary" [href]="mail">Open email app ↗</a>
+          <p>
+            If you would like personal guidance, have a question about a lesson,
+            or simply wish to share a thought, please feel free to write to us
+            at
+            <a [href]="mail">jaisviashplani1309@gmail.com</a>.
+            We would be glad to hear from you and will do our best to reply.
+          </p>
         } @else {
           <h2>Settings</h2>
           <label class="option"

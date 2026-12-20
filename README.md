@@ -16,7 +16,7 @@ Use Node 24.15+ and run `npm ci` then `npm run build`. Preview with `python3 -m 
 - tests.ts assembles these tests and supplemental higher-level reviews. question.ts handles hints and options in both lessons and tests. practice.ts and practice.html manage scoring and retries.
 - The last five full scores per test, preferences, notes and completed lessons are stored locally under michi1. Retry rounds do not replace full scores.
 
-Contact opens an email draft. Set email in main.ts and bind the address field in app.html to prefill a recipient. 
+Contact shows the mentor email address and opens an email draft when it is clicked. 
 Only N5 is enabled. Add the zero-based level index to available in main.ts when releasing another course. The other levels retain their saved data.
 
 Study notes live in content/study-notes.json. Each section maps to original PDF page IDs. Rows contain Japanese, an optional reading, and the meaning. Repeated worksheets are grouped. No source scans are required.

@@ -210,14 +210,11 @@ class App {
       this.saved = false;
     }
   }
-  email = "";
-  message = "";
   get mail() {
     return (
-      "mailto:" +
-      this.email +
-      "?subject=JLPT%20feedback&body=" +
-      encodeURIComponent(this.message)
+      "mailto:jaisviashplani1309@gmail.com" +
+      "?subject=" +
+      encodeURIComponent("Devil Fruit Academy — a question or request for guidance")
     );
   }
 }
